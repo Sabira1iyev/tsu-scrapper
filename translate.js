@@ -13,6 +13,7 @@ const TITLE_MAP = {
     "ასისტენტ პროფესორი": "Assistant Professor",
     "მოწვეული ლექტორი": "Instructor",
     "ლექტორი": "Instructor",
+    "ასისტენტი": "Assistant",
 }
 
 

@@ -1,184 +1,184 @@
-"tsu_id","first_name","last_name","email","title","department_id","original_name","email_guesseed"
-"803","Aleksandre","Boshishvili","aleksandre.boshishvili@tsu.ge","Assistant Professor",,"ალექსანდრე ბოშიშვილი",
-"678","Aleksandre","Kartozia","aleksandre.kartozia@tsu.ge","Professor",,"ალექსანდრე კარტოზია",
-"813","Ana","Letodiani","ana.letodiani@tsu.ge","Assistant Professor",,"ანა ლეთოდიანი",
-"781","Ana","Chikovani","ana.chikovani@tsu.ge","Associate Professor",,"ანა ჩიქოვანი",
-"791","Ana","Kharanauli","ana.kharanauli@tsu.ge","Associate Professor",,"ანა ხარანაული",
-"712","Anastasia","Zakariadze","anastasia.zakariadze@tsu.ge","Associate Professor",,"ანასტასია ზაქარიაძე",
-"714","Apolon","Tabuashvili","apolon.tabuashvili@tsu.ge","Associate Professor",,"აპოლონ თაბუაშვილი",
-"790","Bela","Khabeishvili","bela.khabeishvili@tsu.ge","Professor",,"ბელა ხაბეიშვილი",
-"732","Bondo","Kupatadze","bondo.kupatadze@tsu.ge","Associate Professor",,"ბონდო კუპატაძე",
-"736","Gaga","Lomidze","gaga.lomidze@tsu.ge","Associate Professor",,"გაგა ლომიძე",
-"734","Giorgi","Lobzhanidze","giorgi.lobzhanidze@tsu.ge","Associate Professor",,"გიორგი ლობჟანიძე",
-"772","Giuli","Shabashvili","giuli.shabashvili@tsu.ge","Associate Professor",,"გიული შაბაშვილი",
-"738","Davit","Maziashvili","david.maziashvili@tsu.ge","Associate Professor",,"დავით მაზიაშვილი",
-"721","Dali","Kandelaki","dali.kandelaki@tsu.ge","Associate Professor",,"დალი კანდელაკი",
-"780","Dali","Chitunashvili","dali.chitunashvili@tsu.ge","Associate Professor",,"დალი ჩიტუნაშვილი",
-"679","Darejan","Gardavadze","darejan.gardavadze@tsu.ge","Professor",,"დარეჯან გარდავაძე",
-"645","Darejan","Tvaltvadze","darejan.tvaltvadze@tsu.ge","Professor",,"დარეჯან თვალთვაძე",
-"665","Demur","Jalaghonia","demuri.jalaghonia@tsu.ge","Professor",,"დემურ ჯალაღონია",
-"776","Dimitri","Shvelidze","dimitri.shvelidze@tsu.ge","Associate Professor",,"დიმიტრი შველიძე",
-"711","Eka","Vardoshvili","eka.vardoshvili@tsu.ge","Associate Professor",,"ეკა ვარდოშვილი",
-"728","Ekaterine","Kobakhidze","ekaterine.kobakhidze@tsu.ge","Associate Professor",,"ეკატერინე კობახიძე",
-"750","Ekaterine","Navrozashvili","ekaterine.navrozashvili@tsu.ge","Associate Professor",,"ეკატერინე ნავროზაშვილი",
-"664","Elguja","Khintibidze","elguja.khintibidze@tsu.ge","Professor",,"ელგუჯა ხინთიბიძე",
-"701","Elene","Gogiashvili","elene.gogiashvili@tsu.ge","Associate Professor",,"ელენე გოგიაშვილი",
-"743","Elene","Medzmariashvili","elene.medzmariashvili2@tsu.ge","Professor",,"ელენე მეძმარიაშვილი",
-"9135","Elizbar","Elizbarashvili","elizbar.elizbarashvili@tsu.ge","Associate Professor",,"ელიზბარ ელიზბარაშვილი",
-"690","Elisabed","Bzhalava","elisabed.bzhalava@tsu.ge","Associate Professor",,"ელისაბედ ბჟალავა",
-"652","Valerian","Ramishvili","valerian.ramishvili@tsu.ge","Professor",,"ვალერიან რამიშვილი",
-"648","Vakhtang","Licheli","vakhtang.licheli@tsu.ge","Professor",,"ვახტანგ ლიჩელი",
-"800","Vladimer","Asatiani","vladimer.asatiani@tsu.ge","Assistant Professor",,"ვლადიმერ ასათიანი",
-"805","Zaal","Gogenia","zaal.gogenia@tsu.ge","Assistant Professor",,"ზაალ გოგენია",
-"655","Zaza","Skhirtladze","zaza.skhirtladze@tsu.ge","Professor",,"ზაზა სხირტლაძე",
-"793","Zaza","Khintibidze","zaza.khintibidze@tsu.ge","Associate Professor",,"ზაზა ხინთიბიძე",
-"726","Zviad","Kvitsiani","zviad.kvitsiani@tsu.ge","Associate Professor",,"ზვიად კვიციანი",
-"8849","Zviad","Muradashvili","zviad.muradashvili@tsu.ge","Assistant",,"ზვიად მურადაშვილი",
-"762","Zurab","Baratashvili","zurab.baratashvili@tsu.ge","Associate Professor",,"ზურაბ ბარათაშვილი",
-"799","Tamar","Antadze","tamar.antadze@tsu.ge","Assistant Professor",,"თამარ ანთაძე",
-"801","Tamar","Aptsiauri","tamar.aptsiauri@tsu.ge","Assistant Professor",,"თამარ აფციაური",
-"804","Tamar","Gelashvili","tamara.gelashvili@tsu.ge","Assistant Professor",,"თამარ გელაშვილი",
-"756","Tamar","Paichadze","tamari.paichadze@tsu.ge","Associate Professor",,"თამარ პაიჭაძე",
-"773","Tamar","Sharabidze","tamar.sharabidze@tsu.ge","Associate Professor",,"თამარ შარაბიძე",
-"824","Tamari","Chumburidze","tamari.chumburidze@tsu.ge","Assistant Professor",,"თამარი ჭუმბურიძე","yes"
-"9132","Tea","Tateshvili","thea.tateshvili@tsu.ge","Assistant Professor",,"თეა თათეშვილი",
-"818","Tea","Karchava","tea.karchava@tsu.ge","Associate Professor",,"თეა ქარჩავა",
-"777","Tea","Shurghaia","tea.shurgaia@tsu.ge","Associate Professor",,"თეა შურღაია",
-"788","Tea","Tsitlanadze","tea.tsitlanadze@tsu.ge","Associate Professor",,"თეა წითლანაძე",
-"673","Tedo","Dundua","tedo.dundua@tsu.ge","Professor",,"თედო დუნდუა",
-"700","Teimuraz","Gvimradze","teimuraz.gvimradze@tsu.ge","Associate Professor",,"თეიმურაზ გვიმრაძე",
-"674","Teimuraz","Papaskiri","teimuraz.papaskiri@tsu.ge","Professor",,"თეიმურაზ პაპასქირი",
-"689","Tinatin","Bolkvadze","tinatin.bolkvadze@tsu.ge","Associate Professor",,"თინათინ ბოლქვაძე",
-"644","Tinatin","Dolidze","tinatin.dolidze@tsu.ge","Professor",,"თინათინ დოლიძე",
-"696","Iamze","Gagua","iamze.gagua@tsu.ge","Associate Professor",,"იამზე გაგუა",
-"733","Ivane","Lezhava","ivane.lezhava@tsu.ge","Associate Professor",,"ივანე ლეჟავა",
-"786","Ivane","Tsereteli","ivane.tsereteli@tsu.ge","Associate Professor",,"ივანე წერეთელი",
-"758","Inga","Sanikidze","inga.sanikidze@tsu.ge","Associate Professor",,"ინგა სანიკიძე",
-"651","Inesa","Merabishvili","inesa.merabishvili@tsu.ge","Professor",,"ინესა მერაბიშვილი",
-"9264","Irakli","Batiashvili","irakli.batiashvili@tsu.ge","Professor",,"ირაკლი ბათიაშვილი","yes"
-"691","Irakli","Brachuli","irakli.brachuli@tsu.ge","Professor",,"ირაკლი ბრაჭული",
-"821","Irakli","Chkhaidze","irakli.chkhaidze@tsu.ge","Associate Professor",,"ირაკლი ჩხაიძე",
-"731","Irina","Koshoridze","irina.koshoridze@tsu.ge","Associate Professor",,"ირინა კოშორიძე",
-"699","Irine","Gvelesiani","irine.gvelesiani@tsu.ge","Associate Professor",,"ირინე გველესიანი",
-"706","Irine","Darchia","irine.darchia@tsu.ge","Associate Professor",,"ირინე დარჩია",
-"808","Irine","Demetradze","irine.demetradze@tsu.ge","Associate Professor",,"ირინე დემეტრაძე",
-"745","Irine","Mirijanashvili","irine.mirijanashvili@tsu.ge","Associate Professor",,"ირინე მირიჯანაშვილი",
-"656","Irine","Tatishvili","irina.tatishvili@tsu.ge","Professor",,"ირინე ტატიშვილი",
-"653","Irma","Ratiani","irma.ratiani@tsu.ge","Professor",,"ირმა რატიანი",
-"695","Kakha","Gabunia","kakha.gabunia@tsu.ge","Associate Professor",,"კახა გაბუნია",
-"649","Kakhaber","Loria","kakhaber.loria@tsu.ge","Professor",,"კახაბერ ლორია",
-"8850","Komakhidze","Borisi","komakhidze.borisi@tsu.ge","Assistant",,"კომახიძე ბორისი","yes"
-"692","Konstantine","Bregadze","konstantine.bregadze@tsu.ge","Associate Professor",,"კონსტანტინე ბრეგაძე",
-"816","Konstantine","Pitskhelauri","konatsantine.pitskhelauri@tsu.ge","Associate Professor",,"კონსტანტინე ფიცხელაური",
-"744","Lado","Minashvili","vladimer.minashvili@tsu.ge","Associate Professor",,"ლადო მინაშვილი",
-"659","Lali","Ketsba-khundadze","lali.ketsba-khundadze@tsu.ge","Professor",,"ლალი ქეცბა-ხუნდაძე","yes"
-"8055","Levan","Beburishvili","levan.beburishvili@tsu.ge","Assistant Professor",,"ლევან ბებურიშვილი",
-"672","Levan","Gigineishvili","levan.gigineishvili@tsu.ge","Professor",,"ლევან გიგინეიშვილი",
-"640","Levan","Gordeziani","levan.gordeziani@tsu.ge","Professor",,"ლევან გორდეზიანი",
-"759","Levan","Silagadze","levan.silagadze@tsu.ge","Associate Professor",,"ლევან სილაგაძე",
-"794","Leila","Khubashvili","leila.khubashvili@tsu.ge","Associate Professor",,"ლეილა ხუბაშვილი",
-"637","Lela","Aleksidze","lela.aleksidze@tsu.ge","Professor",,"ლელა ალექსიძე",
-"810","Lela","Ebralidze","lela.ebralidze@tsu.ge","Assistant Professor",,"ლელა ებრალიძე",
-"785","Lela","Tsikhelashvili","lela.tsikhelashvili@tsu.ge","Associate Professor",,"ლელა ციხელაშვილი",
-"822","Lela","Tsipuria","bela.tsipuria@tsu.ge","Assistant Professor",,"ლელა წიფურია",
-"792","Lela","Khachidze","lela.khachidze@tsu.ge","Associate Professor",,"ლელა ხაჩიძე",
-"811","Leri","Tavadze","leri.tavadze@tsu.ge","Assistant Professor",,"ლერი თავაძე",
-"683","Maia","Andronikashvili","maia.andronikashvili@tsu.ge","Associate Professor",,"მაია ანდრონიკაშვილი",
-"717","Maia","Tukhareli","maia.tukhareli@tsu.ge","Associate Professor",,"მაია თუხარელი",
-"735","Maia","Lomia","maia.lomia@tsu.ge","Associate Professor",,"მაია ლომია",
-"819","Maia","Kvrivishvili","maia.kvirvishvili@tsu.ge","Assistant Professor",,"მაია ქვრივიშვილი",
-"770","Maia","Ghambashidze","maia.ghambashidze@tsu.ge","Associate Professor",,"მაია ღამბაშიძე",
-"797","Maia","Javakhidze","maia.javakhidze@tsu.ge","Associate Professor",,"მაია ჯავახიძე",
-"709","Maka","Elbakidze","maka.elbakidze@tsu.ge","Associate Professor",,"მაკა ელბაქიძე",
-"764","Mamia","Surmava","mamia.surmava@tsu.ge","Associate Professor",,"მამია სურმავა",
-"694","Mamuka","Butskhrikidze","mamuka.butskhrikidze@tsu.ge","Associate Professor",,"მამუკა ბუცხრიკიძე",
-"707","Mamuka","Dolidze","mamuka.dolidze@tsu.ge","Associate Professor",,"მამუკა დოლიძე",
-"641","Manana","Gelashvili","manana.gelashvili@tsu.ge","Professor",,"მანანა გელაშვილი",
-"725","Manana","Kvachadze","manana.kvachadze@tsu.ge","Associate Professor",,"მანანა კვაჭაძე",
-"654","Manana","Rusieshvili","manana.rusieshvili@tsu.ge","Professor",,"მანანა რუსიეშვილი",
-"767","Manana","Pkhakadze","manana.pkhakadze@tsu.ge","Associate Professor",,"მანანა ფხაკაძე",
-"751","Mariam","Nanobashvili","mariam.nanobashvili@tsu.ge","Associate Professor",,"მარიამ ნანობაშვილი",
-"658","Mariam","Pilina","mariam.pilina@tsu.ge","Professor",,"მარიამ ფილინა",
-"9133","Mariam","Keburia","mariam.keburia@tsu.ge","Assistant Professor",,"მარიამ ქებურია",
-"779","Mariam","Chachibaia","mariam.chachibaia@tsu.ge","Associate Professor",,"მარიამ ჩაჩიბაია",
-"663","Mariam","Chkhartishvili","mariam.chkhartishvili@tsu.ge","Professor",,"მარიამ ჩხარტიშვილი",
-"9138","Mariana","Oklei","mariana.oklei@tsu.ge","Assistant Professor",,"მარიანა ოკლეი","yes"
-"747","Marika","Mshvildadze","marika.mshvildadze@tsu.ge","Associate Professor",,"მარიკა მშვილდაძე",
-"666","Marika","Jikia","marika.jikia@tsu.ge","Professor",,"მარიკა ჯიქია",
-"682","Marina","Andrazashvili","marina.andrazashvili@tsu.ge","Associate Professor",,"მარინა ანდრაზაშვილი",
-"684","Marine","Aleksidze","marina.aleksidze@tsu.ge","Associate Professor",,"მარინე ალექსიძე",
-"681","Marine","Aleksidze","marine.aleqksidze@tsu.ge","Associate Professor",,"მარინე ალექსიძე",
-"718","Marine","Ivanishvili","marine.ivanishvili@tsu.ge","Associate Professor",,"მარინე ივანიშვილი",
-"729","Marine","Kobeshavidze","marine.kobeshavidze@tsu.ge","Associate Professor",,"მარინე კობეშავიძე",
-"766","Marine","Puturidze","marine.puturidze@tsu.ge","Associate Professor",,"მარინე ფუთურიძე",
-"720","Merab","Kalandadze","merab.kalandadze@tsu.ge","Associate Professor",,"მერაბ კალანდაძე",
-"730","Merab","Kokochashvili","merab.kokochashvili@tsu.ge","Associate Professor",,"მერაბ კოკოჩაშვილი",
-"782","Merab","Chukhua","merab.chukhua@tsu.ge","Professor",,"მერაბ ჩუხუა",
-"693","Mzia","Burjanadze","mzia.burjanadze@tsu.ge","Associate Professor",,"მზია ბურჯანაძე",
-"8056","Mzisa","Buskivadze","mzisa.buskivadze@tsu.ge","Assistant Professor",,"მზისა ბუსკივაძე",
-"742","Mirian","Makharadze","mirian.makharadze@tsu.ge","Associate Professor",,"მირიან მახარაძე",
-"802","Mikheil","Barnovi","mikheil.barnovi@tsu.ge","Associate Professor",,"მიხეილ ბარნოვი",
-"688","Mikheil","Bakhtadze","mikheil.bakhtadze@tsu.ge","Associate Professor",,"მიხეილ ბახტაძე",
-"675","Murman","Papashvili","murman.papashvili@tsu.ge","Professor",,"მურმან პაპაშვილი",
-"752","Natela","Nemsadze","natela.nemsadze@tsu.ge","Associate Professor",,"ნათელა ნემსაძე",
-"795","Natela","Jabua","natela.jabua@tsu.ge","Associate Professor",,"ნათელა ჯაბუა",
-"815","Natia","Pipia","natia.pipia@tsu.ge","Assistant Professor",,"ნათია ფიფია",
-"778","Natia","Chantladze","natia.chantladze@tsu.ge","Associate Professor",,"ნათია ჩანტლაძე",
-"669","Nana","Gaprindashvili","nana.gaprindashvili@tsu.ge","Professor",,"ნანა გაფრინდაშვილი",
-"697","Nana","Gelashvili","nana.gelashvili@tsu.ge","Associate Professor",,"ნანა გელაშვილი",
-"702","Nana","Gonjilashvili","nana.gonjilashvili@tsu.ge","Associate Professor",,"ნანა გონჯილაშვილი",
-"806","Nana","Guliashvili","nana.guliashvili@tsu.ge","Assistant Professor",,"ნანა გულიაშვილი",
-"703","Nana","Guntsadze","nana.guntsadze@tsu.ge","Associate Professor",,"ნანა გუნცაძე",
-"741","Nana","Machavariani","nana.machavariani@tsu.ge","Associate Professor",,"ნანა მაჭავარიანი",
-"657","Nana","Tonia","nana.tonia@tsu.ge","Professor",,"ნანა ტონია",
-"698","Nani","Gelovani","nani.gelovani@tsu.ge","Professor",,"ნანი გელოვანი",
-"723","Nanuli","Kacharava","nanuli.kacharava@tsu.ge","Associate Professor",,"ნანული კაჭარავა",
-"724","Napo","Kvaratskhelia","kvaratskhelia.napo@tsu.ge","Associate Professor",,"ნაპო კვარაცხელია",
-"687","Natalia","Basilaia","natalia.basialaia@tsu.ge","Associate Professor",,"ნატალია ბასილაია",
-"763","Nestan","Sulava","nestan.sulava@tsu.ge","Associate Professor",,"ნესტან სულავა",
-"796","Nikoloz","Javakhishvili","nikolai.javakhishvili@tsu.ge","Associate Professor",,"ნიკოლოზ ჯავახიშვილი",
-"705","Nino","Daraselia","nino.daraselia@tsu.ge","Associate Professor",,"ნინო დარასელია",
-"809","Nino","Dolidze","nino.dolidze@tsu.ge","Assistant Professor",,"ნინო დოლიძე",
-"710","Nino","Ejibadze","nino.ejibadze@tsu.ge","Associate Professor",,"ნინო ეჯიბაძე",
-"757","Nino","Samsonia","nino.samsonia@tsu.ge","Associate Professor",,"ნინო სამსონია",
-"760","Nino","Silagadze","nino.silagadze@tsu.ge","Associate Professor",,"ნინო სილაგაძე",
-"8057","Nino","Simonishvili","nino.simonishvili@tsu.ge","Associate Professor",,"ნინო სიმონიშვილი",
-"817","Nino","Kavtaradze","nino.kavtaradze@tsu.ge","Assistant Professor",,"ნინო ქავთარაძე",
-"769","Nino","Kimeridze","nino.kimeridze@tsu.ge","Associate Professor",,"ნინო ქიმერიძე",
-"774","Nino","Sharashenidze","nino.sharashenidze@tsu.ge","Associate Professor",,"ნინო შარაშენიძე",
-"662","Nino","Chikovani","nino.chikovani@tsu.ge","Professor",,"ნინო ჩიქოვანი",
-"787","Nino","Tsereteli","nino.tsereteli@tsu.ge","Associate Professor",,"ნინო წერეთელი",
-"823","Nino","Chrikishvili","nino.chrikishvili@tsu.ge","Assistant Professor",,"ნინო ჭრიკიშვილი",
-"9136","Nodar","Ardoteli","nodar.ardoteli@tsu.ge","Associate Professor",,"ნოდარ არდოტელი",
-"722","Nunu","Kapanadze","nunu.kapanadze@tsu.ge","Associate Professor",,"ნუნუ კაპანაძე",
-"9134","Omiko","Ejibia","omikoejibia@gmail.com","Assistant Professor",,"ომიკო ეჯიბია",
-"660","Ramaz","Kurdadze","ramaz.kurdadze@tsu.ge","Professor",,"რამაზ ქურდაძე",
-"680","Revaz","Abashia","revaz.abashia@tsu.ge","Associate Professor",,"რევაზ აბაშია",
-"704","Rozeta","Gujejiani","rozeta.gujejiani@tsu.ge","Associate Professor",,"როზეტა გუჯეჯიანი",
-"686","Rusudan","Asatiani","rusudani.asatiani@tsu.ge","Associate Professor",,"რუსუდან ასათიანი",
-"708","Rusudan","Dolidze","rusudan.dolidze@tsu.ge","Associate Professor",,"რუსუდან დოლიძე",
-"713","Rusudan","Zekalashvili","rusudan.zekalashvili@tsu.ge","Associate Professor",,"რუსუდან ზექალაშვილი",
-"753","Rusudan","Nishnianidze","rusudani.nishnianidze@tsu.ge","Associate Professor",,"რუსუდან ნიშნიანიძე",
-"783","Rusudan","Tsanava","rusudan.tsanava@tsu.ge","Associate Professor",,"რუსუდან ცანავა",
-"812","Salome","Kenchoshvili","salome.kenchoshvili@tsu.ge","Assistant Professor",,"სალომე კენჭოშვილი",
-"755","Salome","Omiadze","salome.omiadze@tsu.ge","Associate Professor",,"სალომე ომიაძე",
-"9137","Solomon","Tabutsadze","solomontabutsadze@gmail.com","Associate Professor",,"სოლომონ ტაბუცაძე",
-"8851","Sopio","Totibadze","sofiototibadze@yahoo.com","Associate Professor",,"სოფიო თოთიბაძე",
-"746","Sopio","Mujiri","sopio.mujiri@tsu.ge","Associate Professor",,"სოფიო მუჯირი",
-"677","Sopio","Shamanidi","sopio.shamanidi@tsu.ge","Professor",,"სოფიო შამანიდი",
-"775","Patima","Sheqlashvili","pati.sheklashvili@tsu.ge","Associate Professor",,"ფატიმა შეყლაშვილი",
-"685","Patman","Antadze-malashkhia","patman.antadze@tsu.ge","Associate Professor",,"ფატმან ანთაძე-მალაშხია",
-"8866","Ketevan","Antelava","ketevan.antelava@tsu.ge","Associate Professor",,"ქეთევან ანთელავა","yes"
-"719","Ketevan","Kakitelashvili","ketevan.kakitelashvili@tsu.ge","Associate Professor",,"ქეთევან კაკიტელაშვილი",
-"737","Ketevan","Lortkipanidze","ketevan.lortkipanidze@tsu.ge","Associate Professor",,"ქეთევან ლორთქიფანიძე",
-"740","Ketevan","Margiani-subari","ketevan.margiani@tsu.ge","Associate Professor",,"ქეთევან მარგიანი-სუბარი",
-"748","Ketevan","Nadareishvili","ketevan.nadareishvili@tsu.ge","Associate Professor",,"ქეთევან ნადარეიშვილი",
-"749","Ketevan","Nadiradze","ketevan.nadiradze@tsu.ge","Associate Professor",,"ქეთევან ნადირაძე",
-"761","Ketevan","Sikharulidze","ketevan.sikharulidze@tsu.ge","Associate Professor",,"ქეთევან სიხარულიძე",
-"820","Ketevan","Kutateladze","ketevan.kutateladze@tsu.ge","Assistant Professor",,"ქეთევან ქუთათელაძე",
-"646","Ketevan","Khutsishvili","ketevan.khutsishvili@tsu.ge","Professor",,"ქეთევან ხუციშვილი",
-"638","Tsira","Baramidze","tsira.baramidze@tsu.ge","Professor",,"ცირა ბარამიძე",
-"716","Khatuna","Tumanishvili","khatuna.tumanishvili@tsu.ge","Associate Professor",,"ხათუნა თუმანიშვილი",
-"739","Khvtiso","Mamisimedishvili","khvtiso.mamisimedishvili@tsu.ge","Associate Professor",,"ხვთისო მამისიმედიშვილი",
-"676","Jaba","Samushia","jaba.samushia@tsu.ge","Professor",,"ჯაბა სამუშია",
-"727","Joni","Kvitsiani","joni.kvitsiani@tsu.ge","Associate Professor",,"ჯონი კვიციანი",
+"tsu_id","first_name","last_name","email","title","department_id","original_name","email_guessed","department_name"
+"803","Aleksandre","Boshishvili","aleksandre.boshishvili@tsu.ge","Assistant Professor",,"ალექსანდრე ბოშიშვილი",,"History"
+"678","Aleksandre","Kartozia","aleksandre.kartozia@tsu.ge","Professor",,"ალექსანდრე კარტოზია",,"Foreign Languages and General Philology"
+"813","Ana","Letodiani","ana.letodiani@tsu.ge","Assistant Professor",,"ანა ლეთოდიანი",,"Foreign Languages and General Philology"
+"781","Ana","Chikovani","ana.chikovani@tsu.ge","Associate Professor",,"ანა ჩიქოვანი",,"Foreign Languages and General Philology"
+"791","Ana","Kharanauli","ana.kharanauli@tsu.ge","Associate Professor",,"ანა ხარანაული",,"Georgian Philology"
+"712","Anastasia","Zakariadze","anastasia.zakariadze@tsu.ge","Associate Professor",,"ანასტასია ზაქარიაძე",,"Philosophy and Culture"
+"714","Apolon","Tabuashvili","apolon.tabuashvili@tsu.ge","Associate Professor",,"აპოლონ თაბუაშვილი",,"History"
+"790","Bela","Khabeishvili","bela.khabeishvili@tsu.ge","Professor",,"ბელა ხაბეიშვილი",,"Foreign Languages and General Philology"
+"732","Bondo","Kupatadze","bondo.kupatadze@tsu.ge","Associate Professor",,"ბონდო კუპატაძე",,"History"
+"736","Gaga","Lomidze","gaga.lomidze@tsu.ge","Associate Professor",,"გაგა ლომიძე",,"Foreign Languages and General Philology"
+"734","Giorgi","Lobzhanidze","giorgi.lobzhanidze@tsu.ge","Associate Professor",,"გიორგი ლობჟანიძე",,"Regional Studies"
+"772","Giuli","Shabashvili","giuli.shabashvili@tsu.ge","Associate Professor",,"გიული შაბაშვილი",,"Georgian Philology"
+"738","Davit","Maziashvili","david.maziashvili@tsu.ge","Associate Professor",,"დავით მაზიაშვილი",,"Foreign Languages and General Philology"
+"721","Dali","Kandelaki","dali.kandelaki@tsu.ge","Associate Professor",,"დალი კანდელაკი",,"History"
+"780","Dali","Chitunashvili","dali.chitunashvili@tsu.ge","Associate Professor",,"დალი ჩიტუნაშვილი",,"Regional Studies"
+"679","Darejan","Gardavadze","darejan.gardavadze@tsu.ge","Professor",,"დარეჯან გარდავაძე",,"Regional Studies"
+"645","Darejan","Tvaltvadze","darejan.tvaltvadze@tsu.ge","Professor",,"დარეჯან თვალთვაძე",,"Georgian Philology"
+"665","Demur","Jalaghonia","demuri.jalaghonia@tsu.ge","Professor",,"დემურ ჯალაღონია",,"Philosophy and Culture"
+"776","Dimitri","Shvelidze","dimitri.shvelidze@tsu.ge","Associate Professor",,"დიმიტრი შველიძე",,"History"
+"711","Eka","Vardoshvili","eka.vardoshvili@tsu.ge","Associate Professor",,"ეკა ვარდოშვილი",,"Georgian Philology"
+"728","Ekaterine","Kobakhidze","ekaterine.kobakhidze@tsu.ge","Associate Professor",,"ეკატერინე კობახიძე",,"Foreign Languages and General Philology"
+"750","Ekaterine","Navrozashvili","ekaterine.navrozashvili@tsu.ge","Associate Professor",,"ეკატერინე ნავროზაშვილი",,"Foreign Languages and General Philology"
+"664","Elguja","Khintibidze","elguja.khintibidze@tsu.ge","Professor",,"ელგუჯა ხინთიბიძე",,"Georgian Philology"
+"701","Elene","Gogiashvili","elene.gogiashvili@tsu.ge","Associate Professor",,"ელენე გოგიაშვილი",,"Georgian Philology"
+"743","Elene","Medzmariashvili","elene.medzmariashvili2@tsu.ge","Professor",,"ელენე მეძმარიაშვილი",,"Regional Studies"
+"9135","Elizbar","Elizbarashvili","elizbar.elizbarashvili@tsu.ge","Associate Professor",,"ელიზბარ ელიზბარაშვილი",,"Philosophy and Culture"
+"690","Elisabed","Bzhalava","elisabed.bzhalava@tsu.ge","Associate Professor",,"ელისაბედ ბჟალავა",,"Regional Studies"
+"652","Valerian","Ramishvili","valerian.ramishvili@tsu.ge","Professor",,"ვალერიან რამიშვილი",,"Philosophy and Culture"
+"648","Vakhtang","Licheli","vakhtang.licheli@tsu.ge","Professor",,"ვახტანგ ლიჩელი",,"History"
+"800","Vladimer","Asatiani","vladimer.asatiani@tsu.ge","Assistant Professor",,"ვლადიმერ ასათიანი",,"Art History"
+"805","Zaal","Gogenia","zaal.gogenia@tsu.ge","Assistant Professor",,"ზაალ გოგენია",,"History"
+"655","Zaza","Skhirtladze","zaza.skhirtladze@tsu.ge","Professor",,"ზაზა სხირტლაძე",,"Art History"
+"793","Zaza","Khintibidze","zaza.khintibidze@tsu.ge","Associate Professor",,"ზაზა ხინთიბიძე",,"Foreign Languages and General Philology"
+"726","Zviad","Kvitsiani","zviad.kvitsiani@tsu.ge","Associate Professor",,"ზვიად კვიციანი",,"History"
+"8849","Zviad","Muradashvili","zviad.muradashvili@tsu.ge","Assistant",,"ზვიად მურადაშვილი",,"REVIEW"
+"762","Zurab","Baratashvili","zurab.baratashvili@tsu.ge","Associate Professor",,"ზურაბ ბარათაშვილი",,"Foreign Languages and General Philology"
+"799","Tamar","Antadze","tamar.antadze@tsu.ge","Assistant Professor",,"თამარ ანთაძე",,"History"
+"801","Tamar","Aptsiauri","tamar.aptsiauri@tsu.ge","Assistant Professor",,"თამარ აფციაური",,"Foreign Languages and General Philology"
+"804","Tamar","Gelashvili","tamara.gelashvili@tsu.ge","Assistant Professor",,"თამარ გელაშვილი",,"Foreign Languages and General Philology"
+"756","Tamar","Paichadze","tamari.paichadze@tsu.ge","Associate Professor",,"თამარ პაიჭაძე",,"Georgian Philology"
+"773","Tamar","Sharabidze","tamar.sharabidze@tsu.ge","Associate Professor",,"თამარ შარაბიძე",,"Georgian Philology"
+"824","Tamari","Chumburidze","tamari.chumburidze@tsu.ge","Assistant Professor",,"თამარი ჭუმბურიძე","yes","Foreign Languages and General Philology"
+"9132","Tea","Tateshvili","thea.tateshvili@tsu.ge","Assistant Professor",,"თეა თათეშვილი",,"Foreign Languages and General Philology"
+"818","Tea","Karchava","tea.karchava@tsu.ge","Associate Professor",,"თეა ქარჩავა",,"History"
+"777","Tea","Shurghaia","tea.shurgaia@tsu.ge","Associate Professor",,"თეა შურღაია",,"Regional Studies"
+"788","Tea","Tsitlanadze","tea.tsitlanadze@tsu.ge","Associate Professor",,"თეა წითლანაძე",,"History"
+"673","Tedo","Dundua","tedo.dundua@tsu.ge","Professor",,"თედო დუნდუა",,"History"
+"700","Teimuraz","Gvimradze","teimuraz.gvimradze@tsu.ge","Associate Professor",,"თეიმურაზ გვიმრაძე",,"History"
+"674","Teimuraz","Papaskiri","teimuraz.papaskiri@tsu.ge","Professor",,"თეიმურაზ პაპასქირი",,"History"
+"689","Tinatin","Bolkvadze","tinatin.bolkvadze@tsu.ge","Associate Professor",,"თინათინ ბოლქვაძე",,"Foreign Languages and General Philology"
+"644","Tinatin","Dolidze","tinatin.dolidze@tsu.ge","Professor",,"თინათინ დოლიძე",,"Foreign Languages and General Philology"
+"696","Iamze","Gagua","iamze.gagua@tsu.ge","Associate Professor",,"იამზე გაგუა",,"Foreign Languages and General Philology"
+"733","Ivane","Lezhava","ivane.lezhava@tsu.ge","Associate Professor",,"ივანე ლეჟავა",,"Foreign Languages and General Philology"
+"786","Ivane","Tsereteli","ivane.tsereteli@tsu.ge","Associate Professor",,"ივანე წერეთელი",,"Philosophy and Culture"
+"758","Inga","Sanikidze","inga.sanikidze@tsu.ge","Associate Professor",,"ინგა სანიკიძე",,"Georgian Philology"
+"651","Inesa","Merabishvili","inesa.merabishvili@tsu.ge","Professor",,"ინესა მერაბიშვილი",,"Foreign Languages and General Philology"
+"9264","Irakli","Batiashvili","irakli.batiashvili@tsu.ge","Professor",,"ირაკლი ბათიაშვილი","yes","REVIEW"
+"691","Irakli","Brachuli","irakli.brachuli@tsu.ge","Professor",,"ირაკლი ბრაჭული",,"Philosophy and Culture"
+"821","Irakli","Chkhaidze","irakli.chkhaidze@tsu.ge","Associate Professor",,"ირაკლი ჩხაიძე",,"Philosophy and Culture"
+"731","Irina","Koshoridze","irina.koshoridze@tsu.ge","Associate Professor",,"ირინა კოშორიძე",,"Art History"
+"699","Irine","Gvelesiani","irine.gvelesiani@tsu.ge","Associate Professor",,"ირინე გველესიანი",,"Foreign Languages and General Philology"
+"706","Irine","Darchia","irine.darchia@tsu.ge","Associate Professor",,"ირინე დარჩია",,"Foreign Languages and General Philology"
+"808","Irine","Demetradze","irine.demetradze@tsu.ge","Associate Professor",,"ირინე დემეტრაძე",,"Foreign Languages and General Philology"
+"745","Irine","Mirijanashvili","irine.mirijanashvili@tsu.ge","Associate Professor",,"ირინე მირიჯანაშვილი",,"Art History"
+"656","Irine","Tatishvili","irina.tatishvili@tsu.ge","Professor",,"ირინე ტატიშვილი",,"Regional Studies"
+"653","Irma","Ratiani","irma.ratiani@tsu.ge","Professor",,"ირმა რატიანი",,"Foreign Languages and General Philology"
+"695","Kakha","Gabunia","kakha.gabunia@tsu.ge","Associate Professor",,"კახა გაბუნია",,"Georgian Philology"
+"649","Kakhaber","Loria","kakhaber.loria@tsu.ge","Professor",,"კახაბერ ლორია",,"Georgian Philology"
+"8850","Komakhidze","Borisi","komakhidze.borisi@tsu.ge","Assistant",,"კომახიძე ბორისი","yes","REVIEW"
+"692","Konstantine","Bregadze","konstantine.bregadze@tsu.ge","Associate Professor",,"კონსტანტინე ბრეგაძე",,"Foreign Languages and General Philology"
+"816","Konstantine","Pitskhelauri","konatsantine.pitskhelauri@tsu.ge","Associate Professor",,"კონსტანტინე ფიცხელაური",,"History"
+"744","Lado","Minashvili","vladimer.minashvili@tsu.ge","Associate Professor",,"ლადო მინაშვილი",,"Georgian Philology"
+"659","Lali","Ketsba-khundadze","lali.ketsba-khundadze@tsu.ge","Professor",,"ლალი ქეცბა-ხუნდაძე","yes","Foreign Languages and General Philology"
+"8055","Levan","Beburishvili","levan.beburishvili@tsu.ge","Assistant Professor",,"ლევან ბებურიშვილი",,"Georgian Philology"
+"672","Levan","Gigineishvili","levan.gigineishvili@tsu.ge","Professor",,"ლევან გიგინეიშვილი",,"Foreign Languages and General Philology"
+"640","Levan","Gordeziani","levan.gordeziani@tsu.ge","Professor",,"ლევან გორდეზიანი",,"History"
+"759","Levan","Silagadze","levan.silagadze@tsu.ge","Associate Professor",,"ლევან სილაგაძე",,"Art History"
+"794","Leila","Khubashvili","leila.khubashvili@tsu.ge","Associate Professor",,"ლეილა ხუბაშვილი",,"History"
+"637","Lela","Aleksidze","lela.aleksidze@tsu.ge","Professor",,"ლელა ალექსიძე",,"Philosophy and Culture"
+"810","Lela","Ebralidze","lela.ebralidze@tsu.ge","Assistant Professor",,"ლელა ებრალიძე",,"Foreign Languages and General Philology"
+"785","Lela","Tsikhelashvili","lela.tsikhelashvili@tsu.ge","Associate Professor",,"ლელა ციხელაშვილი",,"Georgian Philology"
+"822","Lela","Tsipuria","bela.tsipuria@tsu.ge","Assistant Professor",,"ლელა წიფურია",,"Art History"
+"792","Lela","Khachidze","lela.khachidze@tsu.ge","Associate Professor",,"ლელა ხაჩიძე",,"Georgian Philology"
+"811","Leri","Tavadze","leri.tavadze@tsu.ge","Assistant Professor",,"ლერი თავაძე",,"History"
+"683","Maia","Andronikashvili","maia.andronikashvili@tsu.ge","Associate Professor",,"მაია ანდრონიკაშვილი",,"Regional Studies"
+"717","Maia","Tukhareli","maia.tukhareli@tsu.ge","Associate Professor",,"მაია თუხარელი",,"Foreign Languages and General Philology"
+"735","Maia","Lomia","maia.lomia@tsu.ge","Associate Professor",,"მაია ლომია",,"Georgian Philology"
+"819","Maia","Kvrivishvili","maia.kvirvishvili@tsu.ge","Assistant Professor",,"მაია ქვრივიშვილი",,"Philosophy and Culture"
+"770","Maia","Ghambashidze","maia.ghambashidze@tsu.ge","Associate Professor",,"მაია ღამბაშიძე",,"Regional Studies"
+"797","Maia","Javakhidze","maia.javakhidze@tsu.ge","Associate Professor",,"მაია ჯავახიძე",,"Foreign Languages and General Philology"
+"709","Maka","Elbakidze","maka.elbakidze@tsu.ge","Associate Professor",,"მაკა ელბაქიძე",,"Georgian Philology"
+"764","Mamia","Surmava","mamia.surmava@tsu.ge","Associate Professor",,"მამია სურმავა",,"Philosophy and Culture"
+"694","Mamuka","Butskhrikidze","mamuka.butskhrikidze@tsu.ge","Associate Professor",,"მამუკა ბუცხრიკიძე",,"Regional Studies"
+"707","Mamuka","Dolidze","mamuka.dolidze@tsu.ge","Associate Professor",,"მამუკა დოლიძე",,"Philosophy and Culture"
+"641","Manana","Gelashvili","manana.gelashvili@tsu.ge","Professor",,"მანანა გელაშვილი",,"Foreign Languages and General Philology"
+"725","Manana","Kvachadze","manana.kvachadze@tsu.ge","Associate Professor",,"მანანა კვაჭაძე",,"Regional Studies"
+"654","Manana","Rusieshvili","manana.rusieshvili@tsu.ge","Professor",,"მანანა რუსიეშვილი",,"Foreign Languages and General Philology"
+"767","Manana","Pkhakadze","manana.pkhakadze@tsu.ge","Associate Professor",,"მანანა ფხაკაძე",,"Foreign Languages and General Philology"
+"751","Mariam","Nanobashvili","mariam.nanobashvili@tsu.ge","Associate Professor",,"მარიამ ნანობაშვილი",,"Regional Studies"
+"658","Mariam","Pilina","mariam.pilina@tsu.ge","Professor",,"მარიამ ფილინა",,"Foreign Languages and General Philology"
+"9133","Mariam","Keburia","mariam.keburia@tsu.ge","Assistant Professor",,"მარიამ ქებურია",,"Foreign Languages and General Philology"
+"779","Mariam","Chachibaia","mariam.chachibaia@tsu.ge","Associate Professor",,"მარიამ ჩაჩიბაია",,"Regional Studies"
+"663","Mariam","Chkhartishvili","mariam.chkhartishvili@tsu.ge","Professor",,"მარიამ ჩხარტიშვილი",,"History"
+"9138","Mariana","Oklei","mariana.oklei@tsu.ge","Assistant Professor",,"მარიანა ოკლეი","yes","Art History"
+"747","Marika","Mshvildadze","marika.mshvildadze@tsu.ge","Associate Professor",,"მარიკა მშვილდაძე",,"History"
+"666","Marika","Jikia","marika.jikia@tsu.ge","Professor",,"მარიკა ჯიქია",,"Regional Studies"
+"682","Marina","Andrazashvili","marina.andrazashvili@tsu.ge","Associate Professor",,"მარინა ანდრაზაშვილი",,"Foreign Languages and General Philology"
+"684","Marine","Aleksidze","marina.aleksidze@tsu.ge","Associate Professor",,"მარინე ალექსიძე",,"Foreign Languages and General Philology"
+"681","Marine","Aleksidze","marine.aleqksidze@tsu.ge","Associate Professor",,"მარინე ალექსიძე",,"Regional Studies"
+"718","Marine","Ivanishvili","marine.ivanishvili@tsu.ge","Associate Professor",,"მარინე ივანიშვილი",,"Foreign Languages and General Philology"
+"729","Marine","Kobeshavidze","marine.kobeshavidze@tsu.ge","Associate Professor",,"მარინე კობეშავიძე",,"Foreign Languages and General Philology"
+"766","Marine","Puturidze","marine.puturidze@tsu.ge","Associate Professor",,"მარინე ფუთურიძე",,"History"
+"720","Merab","Kalandadze","merab.kalandadze@tsu.ge","Associate Professor",,"მერაბ კალანდაძე",,"History"
+"730","Merab","Kokochashvili","merab.kokochashvili@tsu.ge","Associate Professor",,"მერაბ კოკოჩაშვილი",,"Art History"
+"782","Merab","Chukhua","merab.chukhua@tsu.ge","Professor",,"მერაბ ჩუხუა",,"Regional Studies"
+"693","Mzia","Burjanadze","mzia.burjanadze@tsu.ge","Associate Professor",,"მზია ბურჯანაძე",,"Regional Studies"
+"8056","Mzisa","Buskivadze","mzisa.buskivadze@tsu.ge","Assistant Professor",,"მზისა ბუსკივაძე",,"Regional Studies"
+"742","Mirian","Makharadze","mirian.makharadze@tsu.ge","Associate Professor",,"მირიან მახარაძე",,"Regional Studies"
+"802","Mikheil","Barnovi","mikheil.barnovi@tsu.ge","Associate Professor",,"მიხეილ ბარნოვი",,"Regional Studies"
+"688","Mikheil","Bakhtadze","mikheil.bakhtadze@tsu.ge","Associate Professor",,"მიხეილ ბახტაძე",,"History"
+"675","Murman","Papashvili","murman.papashvili@tsu.ge","Professor",,"მურმან პაპაშვილი",,"History"
+"752","Natela","Nemsadze","natela.nemsadze@tsu.ge","Associate Professor",,"ნათელა ნემსაძე",,"Foreign Languages and General Philology"
+"795","Natela","Jabua","natela.jabua@tsu.ge","Associate Professor",,"ნათელა ჯაბუა",,"Art History"
+"815","Natia","Pipia","natia.pipia@tsu.ge","Assistant Professor",,"ნათია ფიფია",,"History"
+"778","Natia","Chantladze","natia.chantladze@tsu.ge","Associate Professor",,"ნათია ჩანტლაძე",,"Regional Studies"
+"669","Nana","Gaprindashvili","nana.gaprindashvili@tsu.ge","Professor",,"ნანა გაფრინდაშვილი",,"Foreign Languages and General Philology"
+"697","Nana","Gelashvili","nana.gelashvili@tsu.ge","Associate Professor",,"ნანა გელაშვილი",,"Regional Studies"
+"702","Nana","Gonjilashvili","nana.gonjilashvili@tsu.ge","Associate Professor",,"ნანა გონჯილაშვილი",,"Georgian Philology"
+"806","Nana","Guliashvili","nana.guliashvili@tsu.ge","Assistant Professor",,"ნანა გულიაშვილი",,"Philosophy and Culture"
+"703","Nana","Guntsadze","nana.guntsadze@tsu.ge","Associate Professor",,"ნანა გუნცაძე",,"Foreign Languages and General Philology"
+"741","Nana","Machavariani","nana.machavariani@tsu.ge","Associate Professor",,"ნანა მაჭავარიანი",,"Regional Studies"
+"657","Nana","Tonia","nana.tonia@tsu.ge","Professor",,"ნანა ტონია",,"Foreign Languages and General Philology"
+"698","Nani","Gelovani","nani.gelovani@tsu.ge","Professor",,"ნანი გელოვანი",,"Regional Studies"
+"723","Nanuli","Kacharava","nanuli.kacharava@tsu.ge","Associate Professor",,"ნანული კაჭარავა",,"Regional Studies"
+"724","Napo","Kvaratskhelia","kvaratskhelia.napo@tsu.ge","Associate Professor",,"ნაპო კვარაცხელია",,"Philosophy and Culture"
+"687","Natalia","Basilaia","natalia.basialaia@tsu.ge","Associate Professor",,"ნატალია ბასილაია",,"Foreign Languages and General Philology"
+"763","Nestan","Sulava","nestan.sulava@tsu.ge","Associate Professor",,"ნესტან სულავა",,"Georgian Philology"
+"796","Nikoloz","Javakhishvili","nikolai.javakhishvili@tsu.ge","Associate Professor",,"ნიკოლოზ ჯავახიშვილი",,"History"
+"705","Nino","Daraselia","nino.daraselia@tsu.ge","Associate Professor",,"ნინო დარასელია",,"Foreign Languages and General Philology"
+"809","Nino","Dolidze","nino.dolidze@tsu.ge","Assistant Professor",,"ნინო დოლიძე",,"Regional Studies"
+"710","Nino","Ejibadze","nino.ejibadze@tsu.ge","Associate Professor",,"ნინო ეჯიბაძე",,"Regional Studies"
+"757","Nino","Samsonia","nino.samsonia@tsu.ge","Associate Professor",,"ნინო სამსონია",,"Regional Studies"
+"760","Nino","Silagadze","nino.silagadze@tsu.ge","Associate Professor",,"ნინო სილაგაძე",,"Art History"
+"8057","Nino","Simonishvili","nino.simonishvili@tsu.ge","Associate Professor",,"ნინო სიმონიშვილი",,"Art History"
+"817","Nino","Kavtaradze","nino.kavtaradze@tsu.ge","Assistant Professor",,"ნინო ქავთარაძე",,"Foreign Languages and General Philology"
+"769","Nino","Kimeridze","nino.kimeridze@tsu.ge","Associate Professor",,"ნინო ქიმერიძე",,"Foreign Languages and General Philology"
+"774","Nino","Sharashenidze","nino.sharashenidze@tsu.ge","Associate Professor",,"ნინო შარაშენიძე",,"Georgian Philology"
+"662","Nino","Chikovani","nino.chikovani@tsu.ge","Professor",,"ნინო ჩიქოვანი",,"Philosophy and Culture"
+"787","Nino","Tsereteli","nino.tsereteli@tsu.ge","Associate Professor",,"ნინო წერეთელი",,"Foreign Languages and General Philology"
+"823","Nino","Chrikishvili","nino.chrikishvili@tsu.ge","Assistant Professor",,"ნინო ჭრიკიშვილი",,"Foreign Languages and General Philology"
+"9136","Nodar","Ardoteli","nodar.ardoteli@tsu.ge","Associate Professor",,"ნოდარ არდოტელი",,"Regional Studies"
+"722","Nunu","Kapanadze","nunu.kapanadze@tsu.ge","Associate Professor",,"ნუნუ კაპანაძე",,"Foreign Languages and General Philology"
+"9134","Omiko","Ejibia","omikoejibia@gmail.com","Assistant Professor",,"ომიკო ეჯიბია",,"Regional Studies"
+"660","Ramaz","Kurdadze","ramaz.kurdadze@tsu.ge","Professor",,"რამაზ ქურდაძე",,"Georgian Philology"
+"680","Revaz","Abashia","revaz.abashia@tsu.ge","Associate Professor",,"რევაზ აბაშია",,"Regional Studies"
+"704","Rozeta","Gujejiani","rozeta.gujejiani@tsu.ge","Associate Professor",,"როზეტა გუჯეჯიანი",,"History"
+"686","Rusudan","Asatiani","rusudani.asatiani@tsu.ge","Associate Professor",,"რუსუდან ასათიანი",,"Foreign Languages and General Philology"
+"708","Rusudan","Dolidze","rusudan.dolidze@tsu.ge","Associate Professor",,"რუსუდან დოლიძე",,"Foreign Languages and General Philology"
+"713","Rusudan","Zekalashvili","rusudan.zekalashvili@tsu.ge","Associate Professor",,"რუსუდან ზექალაშვილი",,"Georgian Philology"
+"753","Rusudan","Nishnianidze","rusudani.nishnianidze@tsu.ge","Associate Professor",,"რუსუდან ნიშნიანიძე",,"Georgian Philology"
+"783","Rusudan","Tsanava","rusudan.tsanava@tsu.ge","Associate Professor",,"რუსუდან ცანავა",,"Foreign Languages and General Philology"
+"812","Salome","Kenchoshvili","salome.kenchoshvili@tsu.ge","Assistant Professor",,"სალომე კენჭოშვილი",,"Foreign Languages and General Philology"
+"755","Salome","Omiadze","salome.omiadze@tsu.ge","Associate Professor",,"სალომე ომიაძე",,"Georgian Philology"
+"9137","Solomon","Tabutsadze","solomontabutsadze@gmail.com","Associate Professor",,"სოლომონ ტაბუცაძე",,"Foreign Languages and General Philology"
+"8851","Sopio","Totibadze","sofiototibadze@yahoo.com","Associate Professor",,"სოფიო თოთიბაძე",,"REVIEW"
+"746","Sopio","Mujiri","sopio.mujiri@tsu.ge","Associate Professor",,"სოფიო მუჯირი",,"Foreign Languages and General Philology"
+"677","Sopio","Shamanidi","sopio.shamanidi@tsu.ge","Professor",,"სოფიო შამანიდი",,"Foreign Languages and General Philology"
+"775","Patima","Sheqlashvili","pati.sheklashvili@tsu.ge","Associate Professor",,"ფატიმა შეყლაშვილი",,"History"
+"685","Patman","Antadze-malashkhia","patman.antadze@tsu.ge","Associate Professor",,"ფატმან ანთაძე-მალაშხია",,"Regional Studies"
+"8866","Ketevan","Antelava","ketevan.antelava@tsu.ge","Associate Professor",,"ქეთევან ანთელავა","yes","REVIEW"
+"719","Ketevan","Kakitelashvili","ketevan.kakitelashvili@tsu.ge","Associate Professor",,"ქეთევან კაკიტელაშვილი",,"Philosophy and Culture"
+"737","Ketevan","Lortkipanidze","ketevan.lortkipanidze@tsu.ge","Associate Professor",,"ქეთევან ლორთქიფანიძე",,"Regional Studies"
+"740","Ketevan","Margiani-subari","ketevan.margiani@tsu.ge","Associate Professor",,"ქეთევან მარგიანი-სუბარი",,"Georgian Philology"
+"748","Ketevan","Nadareishvili","ketevan.nadareishvili@tsu.ge","Associate Professor",,"ქეთევან ნადარეიშვილი",,"Foreign Languages and General Philology"
+"749","Ketevan","Nadiradze","ketevan.nadiradze@tsu.ge","Associate Professor",,"ქეთევან ნადირაძე",,"History"
+"761","Ketevan","Sikharulidze","ketevan.sikharulidze@tsu.ge","Associate Professor",,"ქეთევან სიხარულიძე",,"Georgian Philology"
+"820","Ketevan","Kutateladze","ketevan.kutateladze@tsu.ge","Assistant Professor",,"ქეთევან ქუთათელაძე",,"History"
+"646","Ketevan","Khutsishvili","ketevan.khutsishvili@tsu.ge","Professor",,"ქეთევან ხუციშვილი",,"History"
+"638","Tsira","Baramidze","tsira.baramidze@tsu.ge","Professor",,"ცირა ბარამიძე",,"Regional Studies"
+"716","Khatuna","Tumanishvili","khatuna.tumanishvili@tsu.ge","Associate Professor",,"ხათუნა თუმანიშვილი",,"Regional Studies"
+"739","Khvtiso","Mamisimedishvili","khvtiso.mamisimedishvili@tsu.ge","Associate Professor",,"ხვთისო მამისიმედიშვილი",,"Georgian Philology"
+"676","Jaba","Samushia","jaba.samushia@tsu.ge","Professor",,"ჯაბა სამუშია",,"History"
+"727","Joni","Kvitsiani","joni.kvitsiani@tsu.ge","Associate Professor",,"ჯონი კვიციანი",,"Regional Studies"

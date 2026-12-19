@@ -4,7 +4,7 @@ import { stringify } from "csv-stringify/sync";
 import { PDFParse } from "pdf-parse";
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const NAME_REGEX = /^\d+\.\s([\s\S]*?)\s(?:\d+\s\d+\/\d+|ლექცია)/;
+const NAME_REGEX = /^\d+\.\s([\s\S]*?)\s(?:\d+\s\d+(?:\/\d+)*|\d+\/\d+|ლექცია)/;
 
 const professors = parse(await readFile("professor.csv", "utf-8"), { columns: true });
 const nameToId = new Map();
@@ -53,11 +53,12 @@ for (const [i, link] of links.entries()) {
             const match = block.match(NAME_REGEX);
             if (!match || !match[1]) {
                 skipped++;
+                if (skipped <= 30) console.log("SKIP:", link.program, JSON.stringify(block.slice(0, 200)));
                 continue;
             };
             const course = match[1]
                 .replace(/\\/g, "")
-                .replace(/\([^)]*ნაკადი[^)]*\)/g, "")
+                .replace(/\([^)]*(ნაკადი|ჯგუფი)[^)]*\)/g, "")
                 .replace(/\s+/g, " ")
                 .trim();
             const flat = block.replace(/\s+/g, " ");
@@ -77,6 +78,10 @@ for (const [i, link] of links.entries()) {
     }
     await sleep(500);
 }
+
+const withCourse = new Set([...pairs.values()].map((p) => p.tsu_id));
+const noCourse = professors.filter((p) => !withCourse.has(p.tsu_id));
+console.log("Professors without courses: ", noCourse.length);
 
 await writeFile("courses.csv", stringify([...pairs.values()], { header: true, quoted: true }), "utf-8");
 console.log("Pairs: ", pairs.size);

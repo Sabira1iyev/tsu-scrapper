@@ -4,6 +4,8 @@ import { PDFParse } from "pdf-parse";
 const links = JSON.parse(await readFile("pdf-links.json", "utf-8"));
 const first = links[0];
 
+
+
 const res = await fetch(first.url);
 console.log(res.status);
 

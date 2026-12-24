@@ -1,0 +1,2859 @@
+[
+  {
+    "tsuId": 803,
+    "firstName": "Aleksandre",
+    "lastName": "Boshishvili",
+    "email": "aleksandre.boshishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ალექსანდრე ბოშიშვილი",
+    "courses": [
+      "საქართველოს ისტორია",
+      "საქართველოს ისტორია (VIII – XV სს.)",
+      "ეთნიკური და დემოგრაფიული პროცესების ისტორია საქართველოში",
+      "ფეოდალური ხანის საქართველოს ისტორიის დოკუმენტური წყაროები"
+    ]
+  },
+  {
+    "tsuId": 678,
+    "firstName": "Aleksandre",
+    "lastName": "Kartozia",
+    "email": "aleksandre.kartozia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ალექსანდრე კარტოზია",
+    "courses": [
+      "გერმანული ენის ისტორია",
+      "გერმანული ენა",
+      "გერმანული ენათმეცნიერების ძირითადი ასპექტები და მეთოდები",
+      "ტექსტის სტილისტიკა (ლინგვისტური და ლიტერატურათმცოდნეობის ანალიზის მეთოდები)"
+    ]
+  },
+  {
+    "tsuId": 813,
+    "firstName": "Ana",
+    "lastName": "Letodiani",
+    "email": "ana.letodiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ანა ლეთოდიანი",
+    "courses": [
+      "ახლო აღმოსავლეთის ქვეყნებისა და საქართველოს ისტორიული ურთიერთობები",
+      "პოეტიკა, რიტორიკა, სტილისტიკა",
+      "წიგნის ბეჭდვის ისტორია და ტექნოლოგიები"
+    ]
+  },
+  {
+    "tsuId": 781,
+    "firstName": "Ana",
+    "lastName": "Chikovani",
+    "email": "ana.chikovani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ანა ჩიქოვანი",
+    "courses": []
+  },
+  {
+    "tsuId": 791,
+    "firstName": "Ana",
+    "lastName": "Kharanauli",
+    "email": "ana.kharanauli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ანა ხარანაული",
+    "courses": [
+      "შესავალი ქართულ ფილოლოგიაში",
+      "ენათა ინტერფერენციები",
+      "წინაათონური და ათონური თარგმანის ენა და თარგმანის ტექნიკა"
+    ]
+  },
+  {
+    "tsuId": 712,
+    "firstName": "Anastasia",
+    "lastName": "Zakariadze",
+    "email": "anastasia.zakariadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ანასტასია ზაქარიაძე",
+    "courses": [
+      "ამერიკული პრაგმატიზმი",
+      "სახელმწიფოს კონტრაქტული თეორია"
+    ]
+  },
+  {
+    "tsuId": 714,
+    "firstName": "Apolon",
+    "lastName": "Tabuashvili",
+    "email": "apolon.tabuashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "აპოლონ თაბუაშვილი",
+    "courses": [
+      "საქართველოს ისტორია",
+      "საქართველო, მეზობელი სახანოები და რუსეთის ექსპანსია",
+      "საქართველოს ისტორია (1801–1917)"
+    ]
+  },
+  {
+    "tsuId": 790,
+    "firstName": "Bela",
+    "lastName": "Khabeishvili",
+    "email": "bela.khabeishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ბელა ხაბეიშვილი",
+    "courses": [
+      "რომანულ ენათა სოციოლინგვისტიკა",
+      "ფრანგულ-ქართული სოციო- პოლიტიკური და დიპლომატიური ტერმინოლოგიის შედარებითი ანალიზი; დარგობრივი თარგმანის სპეციფიკა",
+      "თანმიმდევრული თარგმანი"
+    ]
+  },
+  {
+    "tsuId": 732,
+    "firstName": "Bondo",
+    "lastName": "Kupatadze",
+    "email": "bondo.kupatadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ბონდო კუპატაძე",
+    "courses": [
+      "საქართველოს ისტორია",
+      "საქართველოს ისტორია (1801–1917)",
+      "ქართული ემიგრაციისა და დიასპორების ისტორია (ქართველები საქართველოს გარეთ)",
+      "საქართველოს ხელისუფლების ისტორია",
+      "საქართველოს ახალი და უახლესი ისტორია: ვიზუალური წყაროები (ფოტო, პლაკატი, კარიკატურა, მხატვრობა, კინო)",
+      "საქართველოს ახალი და უახლესი ისტორიის ვიზუალური წყაროები (ფოტო-პლაკატი- კარიკატურა/მხატვრობა-კინო)",
+      "საქართველოს ცენტრალური და ადგილობრივი მმართველობა (XIX- XXI საუკუნეებში)"
+    ]
+  },
+  {
+    "tsuId": 736,
+    "firstName": "Gaga",
+    "lastName": "Lomidze",
+    "email": "gaga.lomidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "გაგა ლომიძე",
+    "courses": [
+      "ნარატოლოგია - თხრობის თეორია",
+      "ტექსტის კვლევის ინტერდისციპლინური და ინტერკულტურული მეთოდოლოგიები",
+      "ესპანური ენის ლათინოამერიკული ვარიანტი"
+    ]
+  },
+  {
+    "tsuId": 734,
+    "firstName": "Giorgi",
+    "lastName": "Lobzhanidze",
+    "email": "giorgi.lobzhanidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "გიორგი ლობჟანიძე",
+    "courses": [
+      "არაბული ენა 4",
+      "თანამედროვე არაბი ავტორი თარგმანსა და ორიგინალში (ეგვიპტური ნოველა. ორენოვანი საკითხავი კურსი)"
+    ]
+  },
+  {
+    "tsuId": 772,
+    "firstName": "Giuli",
+    "lastName": "Shabashvili",
+    "email": "giuli.shabashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "გიული შაბაშვილი",
+    "courses": [
+      "ქართული ენა აკადემიური მიზნებისთვის",
+      "ახალი ქართული ენა - მორფოლოგია 1"
+    ]
+  },
+  {
+    "tsuId": 738,
+    "firstName": "Davit",
+    "lastName": "Maziashvili",
+    "email": "david.maziashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "დავით მაზიაშვილი",
+    "courses": [
+      "ენა და ლინგვისტიკა (ინგლისურ ენაზე)",
+      "შექსპირის პოსტმოსტმოდერნიზმი (პროზა, დრამატურგია, თეატრი)"
+    ]
+  },
+  {
+    "tsuId": 721,
+    "firstName": "Dali",
+    "lastName": "Kandelaki",
+    "email": "dali.kandelaki@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "დალი კანდელაკი",
+    "courses": [
+      "რუსული კულტურა",
+      "რუსეთის ისტორია",
+      "ურთიერთობების ისტორია ევროპულ წყაროებში",
+      "კაზაკები კავკასიაში: ისტორია და კულტურა",
+      "უცხოელი ავტორები რუსეთის შესახებ",
+      "რუსული ისტორიოგრაფია",
+      "რუსული წყაროთმცოდნეობა"
+    ]
+  },
+  {
+    "tsuId": 780,
+    "firstName": "Dali",
+    "lastName": "Chitunashvili",
+    "email": "dali.chitunashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "დალი ჩიტუნაშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 679,
+    "firstName": "Darejan",
+    "lastName": "Gardavadze",
+    "email": "darejan.gardavadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "დარეჯან გარდავაძე",
+    "courses": [
+      "ახალი და უახლესი არაბული ლიტერატურის ისტორია",
+      "თანამედროვე არაბი ავტორი თარგმანსა და ორიგინალში (ეგვიპტური ნოველა. ორენოვანი საკითხავი კურსი)"
+    ]
+  },
+  {
+    "tsuId": 645,
+    "firstName": "Darejan",
+    "lastName": "Tvaltvadze",
+    "email": "darejan.tvaltvadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "დარეჯან თვალთვაძე",
+    "courses": [
+      "ქართული პალეოგრაფია",
+      "ქართული სალიტერატურო ენის ისტორია",
+      "ახალი აღთქმის ძველი ქართული თარგმანები"
+    ]
+  },
+  {
+    "tsuId": 665,
+    "firstName": "Demur",
+    "lastName": "Jalaghonia",
+    "email": "demuri.jalaghonia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "დემურ ჯალაღონია",
+    "courses": [
+      "ფილოსოფიის საფუძვლები"
+    ]
+  },
+  {
+    "tsuId": 776,
+    "firstName": "Dimitri",
+    "lastName": "Shvelidze",
+    "email": "dimitri.shvelidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "დიმიტრი შველიძე",
+    "courses": [
+      "საქართველოს ისტორია (1801–1917)",
+      "ქართული დიპლომატიის ისტორია (IV-XVIII სს.)",
+      "ქართული პოლიტიკური აზროვნების ისტორია (XIX–XX სს.)",
+      "საქართველო და დასავლეთი (XIX- XXI სს.)"
+    ]
+  },
+  {
+    "tsuId": 711,
+    "firstName": "Eka",
+    "lastName": "Vardoshvili",
+    "email": "eka.vardoshvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ეკა ვარდოშვილი",
+    "courses": [
+      "მე-19 საუკუნის ქართველი კლასიკოსები",
+      "რომანტიზმისა და რეალიზმის ძირითადი პრობლემები",
+      "ვაჟასმცოდნეობა"
+    ]
+  },
+  {
+    "tsuId": 728,
+    "firstName": "Ekaterine",
+    "lastName": "Kobakhidze",
+    "email": "ekaterine.kobakhidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ეკატერინე კობახიძე",
+    "courses": [
+      "რომაელი ავტორი",
+      "იტალიური ენა ლათინური ენის მცოდნეთათვის"
+    ]
+  },
+  {
+    "tsuId": 750,
+    "firstName": "Ekaterine",
+    "lastName": "Navrozashvili",
+    "email": "ekaterine.navrozashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ეკატერინე ნავროზაშვილი",
+    "courses": [
+      "ლიტერატურა კულტურათა კომუნიკაციისა და ინტერმედიალობის კონტექსტში",
+      "თარგმანის ისტორია"
+    ]
+  },
+  {
+    "tsuId": 664,
+    "firstName": "Elguja",
+    "lastName": "Khintibidze",
+    "email": "elguja.khintibidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ელგუჯა ხინთიბიძე",
+    "courses": [
+      "რუსთველი და რუსთველოლოგია",
+      "ქართული ლიტერატურა საზღვარგარეთულ ქართველოლოგიაში",
+      "ქართული ჰაგიოგრაფიის სპეციფიკური ტენდენციები"
+    ]
+  },
+  {
+    "tsuId": 701,
+    "firstName": "Elene",
+    "lastName": "Gogiashvili",
+    "email": "elene.gogiashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ელენე გოგიაშვილი",
+    "courses": [
+      "ფოლკლორისტიკის საფუძვლები",
+      "ქართული ფოლკლორი",
+      "ქალის რეპრეზენტაცია ქართულ ზეპირსიტყვიერებაში (ძველი სახელი: გენდერი და კულტურული ტრანსფერი ზეპირსიტყვიერებაში",
+      "თანამედროვე თეორიები მითოლოგიასა და ფოლკლორისტიკაში"
+    ]
+  },
+  {
+    "tsuId": 743,
+    "firstName": "Elene",
+    "lastName": "Medzmariashvili",
+    "email": "elene.medzmariashvili2@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ელენე მეძმარიაშვილი",
+    "courses": [
+      "შესავალი ამერიკისმცოდნეობაში",
+      "აშშ და შორეული აღმოსავლეთი",
+      "აშშ-ს საიმიგრაციო პოლიტიკა"
+    ]
+  },
+  {
+    "tsuId": 9135,
+    "firstName": "Elizbar",
+    "lastName": "Elizbarashvili",
+    "email": "elizbar.elizbarashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ელიზბარ ელიზბარაშვილი",
+    "courses": [
+      "ფილოსოფიის შესავალი"
+    ]
+  },
+  {
+    "tsuId": 690,
+    "firstName": "Elisabed",
+    "lastName": "Bzhalava",
+    "email": "elisabed.bzhalava@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ელისაბედ ბჟალავა",
+    "courses": [
+      "თურქული ენა 1",
+      "თურქული ენა 6",
+      "ენობრივი და ლიტერატურული ურთიერთობები",
+      "თურქული სამეტყველო ეტიკეტი ოფიციალური საქმიანი სტილი (თურქულად)",
+      "თურქული სამეტყველო ეტიკეტი და ოფიციალური საქმიანი სტილი (თურქულად)"
+    ]
+  },
+  {
+    "tsuId": 652,
+    "firstName": "Valerian",
+    "lastName": "Ramishvili",
+    "email": "valerian.ramishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ვალერიან რამიშვილი",
+    "courses": [
+      "ფილოსოფიის შესავალი",
+      "ჰუმანიტარული ცოდნის მეთოდოლოგია"
+    ]
+  },
+  {
+    "tsuId": 648,
+    "firstName": "Vakhtang",
+    "lastName": "Licheli",
+    "email": "vakhtang.licheli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ვახტანგ ლიჩელი",
+    "courses": [
+      "შესავალი არქეოლოგიაში",
+      "ანტიკური არქეოლოგია (კლასიკური და ელინისტური ეპოქა)",
+      "არქეოლოგიური პროექტების მენეჯმენტი"
+    ]
+  },
+  {
+    "tsuId": 800,
+    "firstName": "Vladimer",
+    "lastName": "Asatiani",
+    "email": "vladimer.asatiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ვლადიმერ ასათიანი",
+    "courses": [
+      "ხატვა - ფიგურატიული პლასტიკა I ეტაპი",
+      "შემოქმედებითი პროექტი",
+      "ესთეტიკისა და ხელოვნების უახლეს მიმდინარეობათა ისტორია, II ეტაპი",
+      "ფიგურატიული პლასტიკის სტილიზაცია"
+    ]
+  },
+  {
+    "tsuId": 805,
+    "firstName": "Zaal",
+    "lastName": "Gogenia",
+    "email": "zaal.gogenia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ზაალ გოგენია",
+    "courses": [
+      "ევროპა–ამერიკის ქვეყნების უახლესი ისტორია 1914–1945",
+      "ესპანეთის ისტორია",
+      "თანამედროვე ესპანეთი (პოლიტიკა, ეკონომიკა და სამართლებრივი სისტემა)",
+      "ევროპისა და ამერიკის ქვეყნების უახლესი ისტორია (1914–1945)",
+      "ახალი და უახლესი ისტორიის საფუძვლები",
+      "ჰაბსბურგების ესპანეთი"
+    ]
+  },
+  {
+    "tsuId": 655,
+    "firstName": "Zaza",
+    "lastName": "Skhirtladze",
+    "email": "zaza.skhirtladze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ზაზა სხირტლაძე",
+    "courses": [
+      "შუა საუკუნეების ქართული სახვითი ხელოვნება",
+      "მუზეუმები და გალერეები- მართვის თანამედროვე მეთოდები",
+      "სიმბოლო და სახე ძველ სამყაროში",
+      "ქართული კულტურული მემკვიდრეობა: წყაროები და კვლევები"
+    ]
+  },
+  {
+    "tsuId": 793,
+    "firstName": "Zaza",
+    "lastName": "Khintibidze",
+    "email": "zaza.khintibidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ზაზა ხინთიბიძე",
+    "courses": [
+      "ძველი ბერძენი ავტორი",
+      "ჰომეროსი და რუსთველი"
+    ]
+  },
+  {
+    "tsuId": 726,
+    "firstName": "Zviad",
+    "lastName": "Kvitsiani",
+    "email": "zviad.kvitsiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ზვიად კვიციანი",
+    "courses": [
+      "ზოგადი არქეოლოგია",
+      "საქართველოს არქეოლოგია (გვიანანტიკური ხანა)",
+      "ანტიკური სამყარო და საქართველო"
+    ]
+  },
+  {
+    "tsuId": 8849,
+    "firstName": "Zviad",
+    "lastName": "Muradashvili",
+    "email": "zviad.muradashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant",
+    "faculty": "Faculty of Humanities",
+    "department": "",
+    "originalName": "ზვიად მურადაშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 762,
+    "firstName": "Zurab",
+    "lastName": "Baratashvili",
+    "email": "zurab.baratashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ზურაბ ბარათაშვილი",
+    "courses": [
+      "ენათმეცნიერების თანამედროვე თეორიები და გამოყენებითი ასპექტები",
+      "საველე მეთოდები"
+    ]
+  },
+  {
+    "tsuId": 799,
+    "firstName": "Tamar",
+    "lastName": "Antadze",
+    "email": "tamar.antadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "თამარ ანთაძე",
+    "courses": [
+      "ევროპისა და ამერიკის ქვეყნების ახალი ისტორია (1550–1789)"
+    ]
+  },
+  {
+    "tsuId": 801,
+    "firstName": "Tamar",
+    "lastName": "Aptsiauri",
+    "email": "tamar.aptsiauri@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "თამარ აფციაური",
+    "courses": []
+  },
+  {
+    "tsuId": 804,
+    "firstName": "Tamar",
+    "lastName": "Gelashvili",
+    "email": "tamara.gelashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "თამარ გელაშვილი",
+    "courses": [
+      "ინგლისური ლიტერატურა 4",
+      "ენა და ლინგვისტიკა (ინგლისურ ენაზე)",
+      "ინგლისური დრამა მეორე მსოფლიო ომის შემდეგ",
+      "ინგლისური ტექსტის და დისკურსის კვლევის მეთოდები",
+      "დისტოპიური რომანი"
+    ]
+  },
+  {
+    "tsuId": 756,
+    "firstName": "Tamar",
+    "lastName": "Paichadze",
+    "email": "tamari.paichadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "თამარ პაიჭაძე",
+    "courses": [
+      "უახლესი ქართული ლიტერატურის ისტორია",
+      "თანამედროვე ქართული პოეზია",
+      "ილიასმცოდნეობა",
+      "მოდერნიზმი ქართულ ლიტერატურაში"
+    ]
+  },
+  {
+    "tsuId": 773,
+    "firstName": "Tamar",
+    "lastName": "Sharabidze",
+    "email": "tamar.sharabidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "თამარ შარაბიძე",
+    "courses": [
+      "XIX საუკუნის ქართული სატირული და იუმორისტული ლიტერატურა",
+      "ვაჟასმცოდნეობა",
+      "ქართული კრიტიკის ისტორია (XIX ს.)"
+    ]
+  },
+  {
+    "tsuId": 824,
+    "firstName": "Tamari",
+    "lastName": "Chumburidze",
+    "email": "tamari.chumburidze@tsu.ge",
+    "emailGuessed": true,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "თამარი ჭუმბურიძე",
+    "courses": [
+      "ტექსტი და კულტურა",
+      "გერმანული ენა 2",
+      "სამეცნიერო მუშაობის ტექნიკები"
+    ]
+  },
+  {
+    "tsuId": 9132,
+    "firstName": "Tea",
+    "lastName": "Tateshvili",
+    "email": "thea.tateshvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "თეა თათეშვილი",
+    "courses": [
+      "შუა საუკუნეები და რენესანსი; მე-17 საუკუნე - ფრანგული თეატრის ოქროს ხანა",
+      "ფრანგული რომანტიზმი; რეალიზმი; სიმბოლიზმი",
+      "სიურრეალიზმი: ლიტერატურული დისკურსი, ხელოვნება, სოციუმი",
+      "ფანტასტიკური ლიტერატურა"
+    ]
+  },
+  {
+    "tsuId": 818,
+    "firstName": "Tea",
+    "lastName": "Karchava",
+    "email": "tea.karchava@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "თეა ქარჩავა",
+    "courses": [
+      "ბიზანტიური თანამეგობრობის ისტორია",
+      "რეფორმაცია და კონტრრეფრომაცია",
+      "ჯვაროსნული აღმოსავლეთი XII-XIII საუკუნეებში",
+      "ინგლისის პარლამენტი და პოლიტიკური კულტურის",
+      "რეფორმაცია და პროტესტანტიზმი"
+    ]
+  },
+  {
+    "tsuId": 777,
+    "firstName": "Tea",
+    "lastName": "Shurghaia",
+    "email": "tea.shurgaia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "თეა შურღაია",
+    "courses": [
+      "სპარსული ენა 2",
+      "სპარსული ენა 4"
+    ]
+  },
+  {
+    "tsuId": 788,
+    "firstName": "Tea",
+    "lastName": "Tsitlanadze",
+    "email": "tea.tsitlanadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "თეა წითლანაძე",
+    "courses": []
+  },
+  {
+    "tsuId": 673,
+    "firstName": "Tedo",
+    "lastName": "Dundua",
+    "email": "tedo.dundua@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "თედო დუნდუა",
+    "courses": []
+  },
+  {
+    "tsuId": 700,
+    "firstName": "Teimuraz",
+    "lastName": "Gvimradze",
+    "email": "teimuraz.gvimradze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "თეიმურაზ გვიმრაძე",
+    "courses": [
+      "კავკასიის ხალხთა ეთნოლოგია",
+      "ეთნიკურობის თეორიები",
+      "ამერიკის ხალხთა ეთნოლოგია",
+      "ეთნოგრაფიული თბილისი"
+    ]
+  },
+  {
+    "tsuId": 674,
+    "firstName": "Teimuraz",
+    "lastName": "Papaskiri",
+    "email": "teimuraz.papaskiri@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "თეიმურაზ პაპასქირი",
+    "courses": [
+      "ევროპა–ამერიკის ქვეყნების უახლესი ისტორია 1914–1945",
+      "ევროპისა და ამერიკის ქვეყნების უახლესი ისტორია (1914–1945)",
+      "საერთაშორისო ურთიერთობების ისტორია ახალ და უახლეს პერიოდში",
+      "საფრანგეთი XVII საუკუნეში",
+      "ამერიკის შეერთებული შტატები: გზა ზესახელმწიფოსკენ (1898-1945)"
+    ]
+  },
+  {
+    "tsuId": 689,
+    "firstName": "Tinatin",
+    "lastName": "Bolkvadze",
+    "email": "tinatin.bolkvadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "თინათინ ბოლქვაძე",
+    "courses": [
+      "ენათმეცნიერების შესავალი",
+      "ლინგვისტური სემიოტიკა",
+      "ლინგვისტურ მოძღვრებათა ისტორია"
+    ]
+  },
+  {
+    "tsuId": 644,
+    "firstName": "Tinatin",
+    "lastName": "Dolidze",
+    "email": "tinatin.dolidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "თინათინ დოლიძე",
+    "courses": []
+  },
+  {
+    "tsuId": 696,
+    "firstName": "Iamze",
+    "lastName": "Gagua",
+    "email": "iamze.gagua@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "იამზე გაგუა",
+    "courses": [
+      "რომაელი ავტორი",
+      "კლასიკური ენებიდან თარგმანის თეორია და პრაქტიკა",
+      "ლათინური ენის ისტორია"
+    ]
+  },
+  {
+    "tsuId": 733,
+    "firstName": "Ivane",
+    "lastName": "Lezhava",
+    "email": "ivane.lezhava@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ივანე ლეჟავა",
+    "courses": [
+      "ენათმეცნიერების შესავალი",
+      "ზოგადი ფონეტიკა და ფონოლოგია"
+    ]
+  },
+  {
+    "tsuId": 786,
+    "firstName": "Ivane",
+    "lastName": "Tsereteli",
+    "email": "ivane.tsereteli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ივანე წერეთელი",
+    "courses": [
+      "შესავალი კულტურის მეცნიერებებში",
+      "ძირითადი ცნებები და კონცეფციები კულტურის მეცნიერებებში",
+      "კულტურული ტრავმა",
+      "XX საუკუნის 90-იანი წლების საქართველო კულტურულ ნარატივში",
+      "საქართველოს საბჭოთა წარსული კოლექტიურ მეხსიერებაში"
+    ]
+  },
+  {
+    "tsuId": 758,
+    "firstName": "Inga",
+    "lastName": "Sanikidze",
+    "email": "inga.sanikidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ინგა სანიკიძე",
+    "courses": [
+      "ახალი ქართული ენა - მორფოლოგია 1",
+      "ახალი ქართული ენა - მორფოლოგია 2",
+      "ქართული წერისა და მეტყველების კულტურა",
+      "მხატვრული თარგმანის კრიტიკა"
+    ]
+  },
+  {
+    "tsuId": 651,
+    "firstName": "Inesa",
+    "lastName": "Merabishvili",
+    "email": "inesa.merabishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ინესა მერაბიშვილი",
+    "courses": [
+      "თარგმანი, როგორც კულტურათა დიალოგი",
+      "ინგლისური რომანტიზმი და მისი აღქმა საქართველოში (ინგლისურ ენაზე)"
+    ]
+  },
+  {
+    "tsuId": 9264,
+    "firstName": "Irakli",
+    "lastName": "Batiashvili",
+    "email": "irakli.batiashvili@tsu.ge",
+    "emailGuessed": true,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "",
+    "originalName": "ირაკლი ბათიაშვილი",
+    "courses": [
+      "კულტურის ფილოსოფია"
+    ]
+  },
+  {
+    "tsuId": 691,
+    "firstName": "Irakli",
+    "lastName": "Brachuli",
+    "email": "irakli.brachuli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ირაკლი ბრაჭული",
+    "courses": [
+      "ფილოსოფიის შესავალი",
+      "სახელმწიფოს კონტრაქტული თეორია"
+    ]
+  },
+  {
+    "tsuId": 821,
+    "firstName": "Irakli",
+    "lastName": "Chkhaidze",
+    "email": "irakli.chkhaidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ირაკლი ჩხაიძე",
+    "courses": [
+      "ნაციონალიზმის კულტურული ასპექტები",
+      "ისტორიის აღქმა და რეპრეზენტაცია, მეხსიერების პოლიტიკა",
+      "სასწავლო პრაქტიკა",
+      "პოპულიზმი და ნაციონალიზმი"
+    ]
+  },
+  {
+    "tsuId": 731,
+    "firstName": "Irina",
+    "lastName": "Koshoridze",
+    "email": "irina.koshoridze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ირინა კოშორიძე",
+    "courses": [
+      "მუზეუმები და გალერეები- მართვის თანამედროვე მეთოდები",
+      "აღმოსავლური ხელოვნება - ინდოეთი და შორეული აღმოსავლეთი (ჩინეთი, კორეა, იაპონია)",
+      "მსოფლიო ხელოვნების ისტორია"
+    ]
+  },
+  {
+    "tsuId": 699,
+    "firstName": "Irine",
+    "lastName": "Gvelesiani",
+    "email": "irine.gvelesiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ირინე გველესიანი",
+    "courses": [
+      "ენა და ლინგვისტიკა (ინგლისურ ენაზე)",
+      "პრაქტიკული იურიდიული თარგმანი 1 (ინგლისურენოვანი იურიდიული დოკუმენტაციის თარგმანი)"
+    ]
+  },
+  {
+    "tsuId": 706,
+    "firstName": "Irine",
+    "lastName": "Darchia",
+    "email": "irine.darchia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ირინე დარჩია",
+    "courses": [
+      "ძველი ბერძენი ავტორი",
+      "კვლევის მეთოდები ბერძნულ-რომაულ ფილოლოგიაში"
+    ]
+  },
+  {
+    "tsuId": 808,
+    "firstName": "Irine",
+    "lastName": "Demetradze",
+    "email": "irine.demetradze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ირინე დემეტრაძე",
+    "courses": [
+      "ინგლისური ლიტერატურა 4"
+    ]
+  },
+  {
+    "tsuId": 745,
+    "firstName": "Irine",
+    "lastName": "Mirijanashvili",
+    "email": "irine.mirijanashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ირინე მირიჯანაშვილი",
+    "courses": [
+      "XIX-XX საუკუნების დასავლეთ ევროპისა და ამერიკის არქიტექტურა"
+    ]
+  },
+  {
+    "tsuId": 656,
+    "firstName": "Irine",
+    "lastName": "Tatishvili",
+    "email": "irina.tatishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ირინე ტატიშვილი",
+    "courses": [
+      "აქადური ენა",
+      "ხეთური რელიგიური ტექსტები"
+    ]
+  },
+  {
+    "tsuId": 653,
+    "firstName": "Irma",
+    "lastName": "Ratiani",
+    "email": "irma.ratiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ირმა რატიანი",
+    "courses": [
+      "დრამის პოეტიკა",
+      "თანამედროვე ლიტერატურული მიმდინარეობანი - მოდერნიზმიდან გლობალიზაციამდე",
+      "შედარებითი ლიტერატურათმცოდნეობა (კომპარატივისტიკა)"
+    ]
+  },
+  {
+    "tsuId": 695,
+    "firstName": "Kakha",
+    "lastName": "Gabunia",
+    "email": "kakha.gabunia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "კახა გაბუნია",
+    "courses": [
+      "ახალი ქართული ენა - მორფოლოგია 1",
+      "ახალი ქართული ენა - მორფოლოგია 2"
+    ]
+  },
+  {
+    "tsuId": 649,
+    "firstName": "Kakhaber",
+    "lastName": "Loria",
+    "email": "kakhaber.loria@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "კახაბერ ლორია",
+    "courses": [
+      "ქართული რომანი მსოფლიო რომანისტიკის კონტექსტში",
+      "თანამედროვე ქართული ლიტერატურული პროცესი",
+      "სკანდინავიის ქვეყნების ლიტერატურა (ნორვეგიის, დანიისა და ისლანდიის ლიტერატურები უძველესი დროიდან 1860-იან წლებამდე)"
+    ]
+  },
+  {
+    "tsuId": 8850,
+    "firstName": "Borisi",
+    "lastName": "Komakhidze",
+    "email": "komakhidze.borisi@tsu.ge",
+    "emailGuessed": true,
+    "title": "Assistant",
+    "faculty": "Faculty of Humanities",
+    "department": "",
+    "originalName": "ბორისი კომახიძე",
+    "courses": []
+  },
+  {
+    "tsuId": 692,
+    "firstName": "Konstantine",
+    "lastName": "Bregadze",
+    "email": "konstantine.bregadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "კონსტანტინე ბრეგაძე",
+    "courses": [
+      "გერმანული ენის ისტორია",
+      "გერმანული ლიტერატურათმცოდნეობის მეთოდები",
+      "გერმანულენოვანი ლიტერატურული ტექსტის ინტერპრეტაცია"
+    ]
+  },
+  {
+    "tsuId": 816,
+    "firstName": "Konstantine",
+    "lastName": "Pitskhelauri",
+    "email": "konatsantine.pitskhelauri@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "კონსტანტინე ფიცხელაური",
+    "courses": [
+      "შესავალი არქეოლოგიაში",
+      "ცენტრალურ ამიერკავკასიური კულტურა ძვ.წ. XIV – XIII სს.",
+      "არქეოლოგია და საზოგადოება",
+      "არქეოლოგიური ობიექტების ფიქსაციისა და იდენტიფიკაციის თანამედროვე ტექნოლოგიები"
+    ]
+  },
+  {
+    "tsuId": 744,
+    "firstName": "Lado",
+    "lastName": "Minashvili",
+    "email": "vladimer.minashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ლადო მინაშვილი",
+    "courses": [
+      "მე-19 საუკუნის ქართველი კლასიკოსები",
+      "ილიასმცოდნეობა",
+      "რომანტიზმი და რეალიზმი (ევროპული და ქართული ლიტერატურული გამოცდილება)"
+    ]
+  },
+  {
+    "tsuId": 659,
+    "firstName": "Lali",
+    "lastName": "Ketsba-khundadze",
+    "email": "lali.ketsba-khundadze@tsu.ge",
+    "emailGuessed": true,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ლალი ქეცბა-ხუნდაძე",
+    "courses": []
+  },
+  {
+    "tsuId": 8055,
+    "firstName": "Levan",
+    "lastName": "Beburishvili",
+    "email": "levan.beburishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ლევან ბებურიშვილი",
+    "courses": [
+      "მე-19 საუკუნის ქართველი კლასიკოსები",
+      "XIX საუკუნის ქართული სატირული და იუმორისტული ლიტერატურა",
+      "ქართული კრიტიკის ისტორია (XIX ს.)"
+    ]
+  },
+  {
+    "tsuId": 672,
+    "firstName": "Levan",
+    "lastName": "Gigineishvili",
+    "email": "levan.gigineishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ლევან გიგინეიშვილი",
+    "courses": [
+      "ბიზანტიური ინტელექტუალური კულტურა",
+      "ბიზანტიელი ავტორი"
+    ]
+  },
+  {
+    "tsuId": 640,
+    "firstName": "Levan",
+    "lastName": "Gordeziani",
+    "email": "levan.gordeziani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ლევან გორდეზიანი",
+    "courses": [
+      "ძველი მსოფლიოს ისტორიის საფუძვლები",
+      "ძველი აღმოსავლეთის ისტორია",
+      "სიძველეთმცოდნეობის ინტერდისციპლინარული სემინარი",
+      "ეგეოსური სამყარო და ძველი აღმოსავლეთი"
+    ]
+  },
+  {
+    "tsuId": 759,
+    "firstName": "Levan",
+    "lastName": "Silagadze",
+    "email": "levan.silagadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ლევან სილაგაძე",
+    "courses": [
+      "ხატვა - ფიგურატიული პლასტიკა I ეტაპი",
+      "ესთეტიკისა და ხელოვნების უახლეს მიმდინარეობათა ისტორია, II ეტაპი",
+      "მხატვრობის გამომსახველობითი ფორმები კინოში"
+    ]
+  },
+  {
+    "tsuId": 794,
+    "firstName": "Leila",
+    "lastName": "Khubashvili",
+    "email": "leila.khubashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ლეილა ხუბაშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 637,
+    "firstName": "Lela",
+    "lastName": "Aleksidze",
+    "email": "lela.aleksidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ლელა ალექსიძე",
+    "courses": [
+      "ანტიკური ფილოსოფია",
+      "აღორძინებისა და ახალი დროის ფილოსოფია",
+      "ანტიკური და ქრისტიანული პლატონიზმი",
+      "პლატონი და არისტოტელე: მათი ფილოსოფიების ონტოლოგიური და ფსიქოლოგიური ასპექტები"
+    ]
+  },
+  {
+    "tsuId": 810,
+    "firstName": "Lela",
+    "lastName": "Ebralidze",
+    "email": "lela.ebralidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ლელა ებრალიძე",
+    "courses": [
+      "ქართული თარგმანის ისტორია",
+      "თანმიმდევრული თარგმანი",
+      "აკადემიური ტექსტის (ფილოლოგია, ისტორია, ხელოვნებათმცოდნეობა, ფილოსოფია, ფსიქოლოგია, სოციოლოგია და სხვა) თარგმანი"
+    ]
+  },
+  {
+    "tsuId": 785,
+    "firstName": "Lela",
+    "lastName": "Tsikhelashvili",
+    "email": "lela.tsikhelashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ლელა ციხელაშვილი",
+    "courses": [
+      "ძველი ქართული ენა",
+      "ქართული სამწერლობო ენის ისტორიული გრამატიკა"
+    ]
+  },
+  {
+    "tsuId": 822,
+    "firstName": "Lela",
+    "lastName": "Tsipuria",
+    "email": "bela.tsipuria@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ლელა წიფურია",
+    "courses": [
+      "მხატვრობის გამომსახველობითი ფორმები კინოში"
+    ]
+  },
+  {
+    "tsuId": 792,
+    "firstName": "Lela",
+    "lastName": "Khachidze",
+    "email": "lela.khachidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ლელა ხაჩიძე",
+    "courses": [
+      "ძველი ქართული ლიტერატურის ისტორია 1",
+      "ხალხური ეპოსის ტიპოლოგია"
+    ]
+  },
+  {
+    "tsuId": 811,
+    "firstName": "Leri",
+    "lastName": "Tavadze",
+    "email": "leri.tavadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ლერი თავაძე",
+    "courses": [
+      "საქართველოს ისტორია",
+      "ქართული ნუმიზმატიკა",
+      "ბიზანტიელი ავტორები საქართველოს შესახებ",
+      "ქართული დიპლომატიის ისტორია (IV-XVIII სს.)",
+      "საქართველო და დასავლეთი (XIX- XXI სს.)",
+      "საქართველო და ქართული საკითხი საერთაშორისო პოლიტიკაში (XIX-XX სს.)"
+    ]
+  },
+  {
+    "tsuId": 683,
+    "firstName": "Maia",
+    "lastName": "Andronikashvili",
+    "email": "maia.andronikashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მაია ანდრონიკაშვილი",
+    "courses": [
+      "ენობრივი და ლიტერატურული ურთიერთობები",
+      "არაბული პრესისა და პოლიტიკური ტექსტების ენა"
+    ]
+  },
+  {
+    "tsuId": 717,
+    "firstName": "Maia",
+    "lastName": "Tukhareli",
+    "email": "maia.tukhareli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მაია თუხარელი",
+    "courses": []
+  },
+  {
+    "tsuId": 735,
+    "firstName": "Maia",
+    "lastName": "Lomia",
+    "email": "maia.lomia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "მაია ლომია",
+    "courses": [
+      "ახალი ქართული ენა - მორფოლოგია 1",
+      "ახალი ქართული ენა - მორფოლოგია 2",
+      "ქართული ენის სტრუქტურული ანალიზი",
+      "ტექსტის ჟანრული მრავალფეროვნება და ენობრივი ანალიზის სპეციფიკა",
+      "კოლხური (მეგრულ-ლაზური) ენის ფონემატური სტრუქტურა",
+      "სახელური და ზმნური ფორმების მორფემული სეგმენტაცია-გლოსირება",
+      "ქართველური ზეპირსიტყვიერების ნიმუშების ლინგვისტური ანალიზი"
+    ]
+  },
+  {
+    "tsuId": 819,
+    "firstName": "Maia",
+    "lastName": "Kvrivishvili",
+    "email": "maia.kvirvishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "მაია ქვრივიშვილი",
+    "courses": [
+      "კულტურა ისტორიული კვლევის ობიექტი (ქართული კულტურის ისტორია)",
+      "ძირითადი ცნებები და კონცეფციები კულტურის მეცნიერებებში",
+      "ნაციონალიზმის კულტურული ასპექტები",
+      "საქართველოს კულტურა საბჭოთა პერიოდში: ძირითადი მახასიათებლები",
+      "ლოკალურ ცივილიზაციათა თეორია და მსოფლიო ისტორია",
+      "საბჭოთა პერიოდში: ძირითადი მახასიათებლები"
+    ]
+  },
+  {
+    "tsuId": 770,
+    "firstName": "Maia",
+    "lastName": "Ghambashidze",
+    "email": "maia.ghambashidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მაია ღამბაშიძე",
+    "courses": [
+      "აქადური ენა 1",
+      "აქადური ენა 2",
+      "ყოველდღიური ყოფა ძველ ახლო აღმოსავლეთში",
+      "აქადური ტექსტები",
+      "მედიცინა ძველ ახლო აღმოსავლეთში",
+      "მიგრაციები ძველ ახლო აღმოსავლეთში"
+    ]
+  },
+  {
+    "tsuId": 797,
+    "firstName": "Maia",
+    "lastName": "Javakhidze",
+    "email": "maia.javakhidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მაია ჯავახიძე",
+    "courses": [
+      "იტალიური ენის ისტორია",
+      "იტალიური ენის თეორიის ძირითადი საკითხები",
+      "ტექსტის ლინგვისტიკა და პრაგმატიკა (იტალიური ენის მაგალითზე)"
+    ]
+  },
+  {
+    "tsuId": 709,
+    "firstName": "Maka",
+    "lastName": "Elbakidze",
+    "email": "maka.elbakidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "მაკა ელბაქიძე",
+    "courses": [
+      "ძველი ქართული ლიტერატურის ისტორია 2",
+      "წიგნის ბეჭდვის ისტორია და ტექნოლოგიები",
+      "სამეცნიერო-ლიტერატურული წერის კულტურა"
+    ]
+  },
+  {
+    "tsuId": 764,
+    "firstName": "Mamia",
+    "lastName": "Surmava",
+    "email": "mamia.surmava@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "მამია სურმავა",
+    "courses": [
+      "ფილოსოფიის შესავალი",
+      "აღორძინებისა და ახალი დროის ფილოსოფია",
+      "სახელმწიფოს კონტრაქტული თეორია"
+    ]
+  },
+  {
+    "tsuId": 694,
+    "firstName": "Mamuka",
+    "lastName": "Butskhrikidze",
+    "email": "mamuka.butskhrikidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მამუკა ბუცხრიკიძე",
+    "courses": [
+      "იუდაიზმი",
+      "ჰოლოკოსტი"
+    ]
+  },
+  {
+    "tsuId": 707,
+    "firstName": "Mamuka",
+    "lastName": "Dolidze",
+    "email": "mamuka.dolidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "მამუკა დოლიძე",
+    "courses": [
+      "ისტორიის ფილოსოფია",
+      "ინფორმაციული საზოგადოება და კომუნიკაცები",
+      "ძალაუფლებია ფენომენოლოგია (გეოპოლიტიკური და გეოსტრატეგიული ტრანსფორმაციები)"
+    ]
+  },
+  {
+    "tsuId": 641,
+    "firstName": "Manana",
+    "lastName": "Gelashvili",
+    "email": "manana.gelashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მანანა გელაშვილი",
+    "courses": [
+      "ინგლისური ლიტერატურა 4",
+      "ფოლკნერის რომანის პოეტიკა და მოდერნიზმი",
+      "ინგლისური ესსე (მე-20 საუკუნის პირველი ნახევარი)"
+    ]
+  },
+  {
+    "tsuId": 725,
+    "firstName": "Manana",
+    "lastName": "Kvachadze",
+    "email": "manana.kvachadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მანანა კვაჭაძე",
+    "courses": [
+      "სპარსული ენა 4",
+      "სპარსული ენა 6",
+      "ირანულ ენათა შესწავლის შესავალი"
+    ]
+  },
+  {
+    "tsuId": 654,
+    "firstName": "Manana",
+    "lastName": "Rusieshvili",
+    "email": "manana.rusieshvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მანანა რუსიეშვილი",
+    "courses": [
+      "ინგლისური ლიტერატურა 4",
+      "ენა და ლინგვისტიკა (ინგლისურ ენაზე)",
+      "ინტერკულტურული კომუნიკაციის ლინგვისტური საფუძვლები ( ინგლისურ ენაზე)",
+      "ტექსტის ლინგვისტიკა (ინგლისურ ენაზე)",
+      "ფოლკნერის რომანის პოეტიკა და მოდერნიზმი",
+      "თარგმანმცოდნეობის კვლევის მეთოდები"
+    ]
+  },
+  {
+    "tsuId": 767,
+    "firstName": "Manana",
+    "lastName": "Pkhakadze",
+    "email": "manana.pkhakadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მანანა ფხაკაძე",
+    "courses": [
+      "შესავალი კლასიკურ ფილოლოგიაში",
+      "ლათინური ენა",
+      "კლასიკური ენებიდან თარგმანის თეორია და პრაქტიკა",
+      "ანტიკური ლიტერატურის ჟანრები 1 - ეპოსი"
+    ]
+  },
+  {
+    "tsuId": 751,
+    "firstName": "Mariam",
+    "lastName": "Nanobashvili",
+    "email": "mariam.nanobashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მარიამ ნანობაშვილი",
+    "courses": [
+      "სემიტურ ენათა შესწავლის შესავალი",
+      "ენობრივი და ლიტერატურული ურთიერთობები",
+      "ქრისტიანული არაბული ლიტერატურა და მისი კვლევის ტრადიცია"
+    ]
+  },
+  {
+    "tsuId": 658,
+    "firstName": "Mariam",
+    "lastName": "Pilina",
+    "email": "mariam.pilina@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მარიამ ფილინა",
+    "courses": []
+  },
+  {
+    "tsuId": 9133,
+    "firstName": "Mariam",
+    "lastName": "Keburia",
+    "email": "mariam.keburia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მარიამ ქებურია",
+    "courses": [
+      "ენა და ლინგვისტიკა (ინგლისურ ენაზე)",
+      "ქართული და ინგლისური ლექსიკოგრაფიის ისტორია (ინგლისურ ენაზე)"
+    ]
+  },
+  {
+    "tsuId": 779,
+    "firstName": "Mariam",
+    "lastName": "Chachibaia",
+    "email": "mariam.chachibaia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მარიამ ჩაჩიბაია",
+    "courses": []
+  },
+  {
+    "tsuId": 663,
+    "firstName": "Mariam",
+    "lastName": "Chkhartishvili",
+    "email": "mariam.chkhartishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "მარიამ ჩხარტიშვილი",
+    "courses": [
+      "ეპოქაში და რუსული იმპერიალიზმი",
+      ",,ქართლის ცხოვრება“ და მისი კულტურულ–ისტორიული მნიშვნელობა",
+      "ქართველთა ნაციონალური კონსოლიდაცია მოდერნულ ეპოქაში და რუსული იმპერიალიზმი",
+      "შესავალი ისტორიის მეცნიერებებში",
+      "ქართული იდენტობის ისტორია"
+    ]
+  },
+  {
+    "tsuId": 9138,
+    "firstName": "Mariana",
+    "lastName": "Oklei",
+    "email": "mariana.oklei@tsu.ge",
+    "emailGuessed": true,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "მარიანა ოკლეი",
+    "courses": [
+      "შესავალი ხელოვნებათმცოდნეობაში",
+      "მხატვრული ნაწარმოების ანალიზი",
+      "დასავლეთის თანამედროვე სახვითი ხელოვნება და დიზაინი",
+      "თეატრალური მხატვრობა: ისტორია და განვითარების ეტაპები"
+    ]
+  },
+  {
+    "tsuId": 747,
+    "firstName": "Marika",
+    "lastName": "Mshvildadze",
+    "email": "marika.mshvildadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "მარიკა მშვილდაძე",
+    "courses": [
+      "ანტიკური ქვეყნების ისტორია",
+      "ძველი წინა აზიის ისტორია და კულტურა (მესოპოტამია, სირია)",
+      "ანტიკური ცივილიზაცია",
+      "ანტიკური სამყარო ეპოქათა მიჯნაზე"
+    ]
+  },
+  {
+    "tsuId": 666,
+    "firstName": "Marika",
+    "lastName": "Jikia",
+    "email": "marika.jikia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მარიკა ჯიქია",
+    "courses": [
+      "თურქულ ენათა შესწავლის შესავალი",
+      "ენობრივი და ლიტერატურული ურთიერთობები",
+      "თურქული არეალისტიკა და დიალექტოლოგია"
+    ]
+  },
+  {
+    "tsuId": 682,
+    "firstName": "Marina",
+    "lastName": "Andrazashvili",
+    "email": "marina.andrazashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მარინა ანდრაზაშვილი",
+    "courses": [
+      "სამეცნიერო-პუბლიცისტური ტექსტის თარგმანის პრაქტიკული კურსი (გერმანულ-ქართული)",
+      "ფსიქოლინგვისტიკის თეორიები გერმანულ ენათმეცნიერებაში"
+    ]
+  },
+  {
+    "tsuId": 684,
+    "firstName": "Marine",
+    "lastName": "Aleksidze",
+    "email": "marina.aleksidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მარინე ალექსიძე",
+    "courses": []
+  },
+  {
+    "tsuId": 681,
+    "firstName": "Marine",
+    "lastName": "Aleksidze",
+    "email": "marine.aleqksidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მარინე ალექსიძე",
+    "courses": []
+  },
+  {
+    "tsuId": 718,
+    "firstName": "Marine",
+    "lastName": "Ivanishvili",
+    "email": "marine.ivanishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მარინე ივანიშვილი",
+    "courses": [
+      "ენათმეცნიერების შესავალი",
+      "ენათა ტიპოლოგია და უნივერსალიები",
+      "დამწერლობის ტიპოლოგია"
+    ]
+  },
+  {
+    "tsuId": 729,
+    "firstName": "Marine",
+    "lastName": "Kobeshavidze",
+    "email": "marine.kobeshavidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "მარინე კობეშავიძე",
+    "courses": [
+      "DELE B1 (ესპანური ენის გაღრმავებული კურსი)"
+    ]
+  },
+  {
+    "tsuId": 766,
+    "firstName": "Marine",
+    "lastName": "Puturidze",
+    "email": "marine.puturidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "მარინე ფუთურიძე",
+    "courses": [
+      "ბრინჯაოს ეპოქის კავკასიის არქეოლოგია"
+    ]
+  },
+  {
+    "tsuId": 720,
+    "firstName": "Merab",
+    "lastName": "Kalandadze",
+    "email": "merab.kalandadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "მერაბ კალანდაძე",
+    "courses": [
+      "ევროპა–ამერიკის ქვეყნების ახალი ისტორია 1550–1789",
+      "ევროპისა და ამერიკის ქვეყნების ახალი ისტორია (1550–1789)",
+      "აღმოსავლეთი და დასავლეთი ახალ და უახლეს პერიოდში"
+    ]
+  },
+  {
+    "tsuId": 730,
+    "firstName": "Merab",
+    "lastName": "Kokochashvili",
+    "email": "merab.kokochashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "მერაბ კოკოჩაშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 782,
+    "firstName": "Merab",
+    "lastName": "Chukhua",
+    "email": "merab.chukhua@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მერაბ ჩუხუა",
+    "courses": [
+      "შესავალი კავკასიოლოგიაში",
+      "კავკასიურ - მედიტერანული ენორივი მიმართებები"
+    ]
+  },
+  {
+    "tsuId": 693,
+    "firstName": "Mzia",
+    "lastName": "Burjanadze",
+    "email": "mzia.burjanadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მზია ბურჯანაძე",
+    "courses": [
+      "სპარსული ენა 1",
+      "ახალი და უახლესი სპარსული ლიტერატურის ისტორია",
+      "ტრადიცია, თეორიული და პრაქტიკული საფუძვლები"
+    ]
+  },
+  {
+    "tsuId": 8056,
+    "firstName": "Mzisa",
+    "lastName": "Buskivadze",
+    "email": "mzisa.buskivadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მზისა ბუსკივაძე",
+    "courses": [
+      "თურქული ენა 4",
+      "შუა საუკუნეებისა და ახალი თურქული ლიტერატურის ისტორია",
+      "თურქული წარმომავლობის ხალხთა ლიტერატურები (აზერბაიჯანული, თურქმენული, უზბეკური, ყაზახური და ყირგიზული ლიტერატურის მაგალითზე) (თურქულად)"
+    ]
+  },
+  {
+    "tsuId": 742,
+    "firstName": "Mirian",
+    "lastName": "Makharadze",
+    "email": "mirian.makharadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მირიან მახარაძე",
+    "courses": [
+      "ახლო აღმოსავლეთის ქვეყნებისა და საქართველოს ისტორიული ურთიერთობები",
+      "თურქეთის ისტორია (ახალი და უახლესი 6 პერიოდი)"
+    ]
+  },
+  {
+    "tsuId": 802,
+    "firstName": "Mikheil",
+    "lastName": "Barnovi",
+    "email": "mikheil.barnovi@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "მიხეილ ბარნოვი",
+    "courses": [
+      "აშშ ისტორია 1877 წლამდე",
+      "შესავალი ამერიკის ინდიელთამცოდნეობაში"
+    ]
+  },
+  {
+    "tsuId": 688,
+    "firstName": "Mikheil",
+    "lastName": "Bakhtadze",
+    "email": "mikheil.bakhtadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "მიხეილ ბახტაძე",
+    "courses": [
+      "საქართველოს ისტორია",
+      "საქართველოს ისტორია (VIII – XV სს.)",
+      "საქართველოს ცენტრალური და ადგილობრივი მმართველობა უძველესი დროიდან მე-18 საუკუნემდე (ჩათვლით)",
+      "გერმანული და რუსული წყაროები ფეოდალური ხანის საქართველოს შესახებ"
+    ]
+  },
+  {
+    "tsuId": 675,
+    "firstName": "Murman",
+    "lastName": "Papashvili",
+    "email": "murman.papashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "მურმან პაპაშვილი",
+    "courses": [
+      "ბიზანტიური თანამეგობრობის ისტორია",
+      "ადრეული შუა საუკუნეები და ჯვაროსნათა ეპოქა",
+      "პაპობა და კათოლიკური ეკლესია შუა საუკუნეებში",
+      "ინკვიზიცია და მისი როლი შუა საუკუნეების საზოგადოებაში"
+    ]
+  },
+  {
+    "tsuId": 752,
+    "firstName": "Natela",
+    "lastName": "Nemsadze",
+    "email": "natela.nemsadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნათელა ნემსაძე",
+    "courses": []
+  },
+  {
+    "tsuId": 795,
+    "firstName": "Natela",
+    "lastName": "Jabua",
+    "email": "natela.jabua@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ნათელა ჯაბუა",
+    "courses": [
+      "შუა საუკუნეების ქრისტიანული აღმოსავლეთის ხელოვნება",
+      "შუა საუკუნეების ქართული ხუროთმოძღვრება",
+      "კულტურული მემკვიდრეობა - თანამედროვე მიდგომები",
+      "უცხო ენა 2-მოდული ახალი და თანამედროვე ხელოვნება 1 არქიტექტურა და იდეოლოგია საბჭოთა საქართველოში"
+    ]
+  },
+  {
+    "tsuId": 815,
+    "firstName": "Natia",
+    "lastName": "Pipia",
+    "email": "natia.pipia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ნათია ფიფია",
+    "courses": [
+      "საქართველოს ისტორია",
+      "ქალი ანტიკური ხანის და შუა საუკუნეების საქართველოში",
+      "ქართული საისტორიო მწერლობა",
+      "საქართველო ანტიკურ ხანაში (ძვ. წ. VΙ-ახ. წ. ΙΙΙ სს.)"
+    ]
+  },
+  {
+    "tsuId": 778,
+    "firstName": "Natia",
+    "lastName": "Chantladze",
+    "email": "natia.chantladze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნათია ჩანტლაძე",
+    "courses": [
+      "ძველი სომხური სამწერლობო ენა (გრაბარი)"
+    ]
+  },
+  {
+    "tsuId": 669,
+    "firstName": "Nana",
+    "lastName": "Gaprindashvili",
+    "email": "nana.gaprindashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნანა გაფრინდაშვილი",
+    "courses": [
+      "შედარებითი ლიტერატურათმცოდნეობის საფუძვლები",
+      "თარგმანმცოდნეობა",
+      "საჯარო გამოსვლის სტრატეგიები"
+    ]
+  },
+  {
+    "tsuId": 697,
+    "firstName": "Nana",
+    "lastName": "Gelashvili",
+    "email": "nana.gelashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნანა გელაშვილი",
+    "courses": [
+      "ისტორიული ქალაქები და საქალაქო ცხოვრება შორეულ აღმოსავლეთში",
+      "შორეული აღმოსავლეთი XXI საუკუნეში"
+    ]
+  },
+  {
+    "tsuId": 702,
+    "firstName": "Nana",
+    "lastName": "Gonjilashvili",
+    "email": "nana.gonjilashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ნანა გონჯილაშვილი",
+    "courses": [
+      "ძველი ქართული ლიტერატურის ისტორია 1",
+      "ქართული სახისმეტყველება",
+      "ხალხური ეპოსის ტიპოლოგია"
+    ]
+  },
+  {
+    "tsuId": 806,
+    "firstName": "Nana",
+    "lastName": "Guliashvili",
+    "email": "nana.guliashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ნანა გულიაშვილი",
+    "courses": [
+      "ფილოსოფიის შესავალი",
+      "შემოქმედების ფილოსოფია",
+      "ფილოსოფიური აზრი სკანდინავიის ქვეყნებში"
+    ]
+  },
+  {
+    "tsuId": 703,
+    "firstName": "Nana",
+    "lastName": "Guntsadze",
+    "email": "nana.guntsadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნანა გუნცაძე",
+    "courses": []
+  },
+  {
+    "tsuId": 741,
+    "firstName": "Nana",
+    "lastName": "Machavariani",
+    "email": "nana.machavariani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნანა მაჭავარიანი",
+    "courses": []
+  },
+  {
+    "tsuId": 657,
+    "firstName": "Nana",
+    "lastName": "Tonia",
+    "email": "nana.tonia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნანა ტონია",
+    "courses": [
+      "ლათინური ენა",
+      "კლასიკური ენებიდან თარგმანის თეორია და პრაქტიკა",
+      "თანამედროვე ლიტერატურული კონცეფციები და ანტიკურობა"
+    ]
+  },
+  {
+    "tsuId": 698,
+    "firstName": "Nani",
+    "lastName": "Gelovani",
+    "email": "nani.gelovani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნანი გელოვანი",
+    "courses": [
+      "ახლო აღმოსავლეთის ისტორია (ახალი და უახლესი პერიოდი)",
+      "ისლამი",
+      "შარიათი (ისტორია, დოგმატიკა, სამართალი)",
+      "რელიგია და პოლიტიკა თანამედროვე ახლო აღმოსავლეთში",
+      "პოლიტიკური ისლამი"
+    ]
+  },
+  {
+    "tsuId": 723,
+    "firstName": "Nanuli",
+    "lastName": "Kacharava",
+    "email": "nanuli.kacharava@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნანული კაჭარავა",
+    "courses": [
+      "თურქული ენა 4",
+      "ენობრივი და ლიტერატურული ურთიერთობები",
+      "თურქების ყოფითი კულტურა (თურქულად)",
+      "სამედიციო დოკუმენტაციის თარგმნის პრაქტიკული კურსი"
+    ]
+  },
+  {
+    "tsuId": 724,
+    "firstName": "Napo",
+    "lastName": "Kvaratskhelia",
+    "email": "kvaratskhelia.napo@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ნაპო კვარაცხელია",
+    "courses": [
+      "მეტაფიზიკა და ონტოლოგია",
+      "შემეცნების თეორია",
+      "ჰუმანიტარული ცოდნის მეთოდოლოგია",
+      "სახელმწიფოს კონტრაქტული თეორია",
+      "დასავლეთ ევროპის შუა საუკუნეების სულიერი კულტურა (ფილოსოფია, განათლება, მეცნიერება)"
+    ]
+  },
+  {
+    "tsuId": 687,
+    "firstName": "Natalia",
+    "lastName": "Basilaia",
+    "email": "natalia.basialaia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნატალია ბასილაია",
+    "courses": []
+  },
+  {
+    "tsuId": 763,
+    "firstName": "Nestan",
+    "lastName": "Sulava",
+    "email": "nestan.sulava@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ნესტან სულავა",
+    "courses": [
+      "ძველი ქართული ლიტერატურის ისტორია 1",
+      "ძველი ქართული ლიტერატურის ისტორია 2",
+      "ქართული მწერლობის ძეგლების რედაქტირებისა და გამოცემის ისტორია"
+    ]
+  },
+  {
+    "tsuId": 796,
+    "firstName": "Nikoloz",
+    "lastName": "Javakhishvili",
+    "email": "nikolai.javakhishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ნიკოლოზ ჯავახიშვილი",
+    "courses": [
+      "ქართული ნუმიზმატიკა",
+      "ქართული ემიგრაციის ისტორია (XX- XXI სს.)",
+      "ქართული იდენტობის ისტორია",
+      "საქართველოს სოციალური და ეკონომიკური ისტორია (XIX-XXI სს.)",
+      "ქართული ჰერალდიკა, ვექსილოლოგია, სფრაგისტიკა და ფალერისტიკა"
+    ]
+  },
+  {
+    "tsuId": 705,
+    "firstName": "Nino",
+    "lastName": "Daraselia",
+    "email": "nino.daraselia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნინო დარასელია",
+    "courses": [
+      "ინგლისური ლიტერატურა 4",
+      "ინგლისური ენა",
+      "დასავლეთ ევროპის ლინგვისტური აზროვნების ისტორია (ინგლისურ ენაზე)",
+      "გერმანიკული ენები ისტორიული ლინგვისტიკის ჭრილში (ინგლისურ ენაზე)"
+    ]
+  },
+  {
+    "tsuId": 809,
+    "firstName": "Nino",
+    "lastName": "Dolidze",
+    "email": "nino.dolidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნინო დოლიძე",
+    "courses": [
+      "არაბული ენა 6",
+      "ახალი და უახლესი არაბული ლიტერატურის ისტორია"
+    ]
+  },
+  {
+    "tsuId": 710,
+    "firstName": "Nino",
+    "lastName": "Ejibadze",
+    "email": "nino.ejibadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნინო ეჯიბაძე",
+    "courses": [
+      "არაბული ენა 6",
+      "არაბული დიალექტოლოგია და ეგვიპტური დიალექტი"
+    ]
+  },
+  {
+    "tsuId": 757,
+    "firstName": "Nino",
+    "lastName": "Samsonia",
+    "email": "nino.samsonia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნინო სამსონია",
+    "courses": [
+      "წინა აზიის ლიტერატურა",
+      "წინა აზიის ხელოვნება (გლიპტიკა)",
+      "ურუქის ლიტერატურული ტრადიცია",
+      "ბრინჯაოს ხანის შუმერული ლიტერატურული ტექსტები I",
+      "შუმერული ტექსტები",
+      "ძველი წინა აზიის ლიტერატურა და და მისი კვლევის ტრადიცია"
+    ]
+  },
+  {
+    "tsuId": 760,
+    "firstName": "Nino",
+    "lastName": "Silagadze",
+    "email": "nino.silagadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ნინო სილაგაძე",
+    "courses": [
+      "ძველი აღმოსავლეთის ხელოვნება",
+      "შუა საუკუნეების ქრისტიანული დასავლეთის ხელოვნება",
+      "აღორძინების ეპოქის ხელოვნება",
+      "სიმბოლო და სახე ძველ სამყაროში"
+    ]
+  },
+  {
+    "tsuId": 8057,
+    "firstName": "Nino",
+    "lastName": "Simonishvili",
+    "email": "nino.simonishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Art History",
+    "originalName": "ნინო სიმონიშვილი",
+    "courses": [
+      "XIX-XX საუკუნეების დასავლური ხელოვნება",
+      "ხელოვნებათმცოდნეობა, როგორც სამეცნიერო დარგი: ისტორიოგრაფია",
+      "კომიკური და ტრაგიკული თანამედროვე ქართულ სახვით ხელოვნებაში"
+    ]
+  },
+  {
+    "tsuId": 817,
+    "firstName": "Nino",
+    "lastName": "Kavtaradze",
+    "email": "nino.kavtaradze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნინო ქავთარაძე",
+    "courses": [
+      "ფრანგული ზღაპარი",
+      "სიურრეალიზმი: ლიტერატურული დისკურსი, ხელოვნება, სოციუმი",
+      "ფანტასტიკური ლიტერატურა"
+    ]
+  },
+  {
+    "tsuId": 769,
+    "firstName": "Nino",
+    "lastName": "Kimeridze",
+    "email": "nino.kimeridze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნინო ქიმერიძე",
+    "courses": [
+      "ტექსტი და კულტურა",
+      "გერმანული ენა 2",
+      "გერმანული ენა",
+      "სემანტიკა (გერმანული ენის მასალაზე)",
+      "გერმანულენოვანი ფილმების ინტერმედიალური ანალიზი ისტორიულ- კულტურულ ჭრილში"
+    ]
+  },
+  {
+    "tsuId": 774,
+    "firstName": "Nino",
+    "lastName": "Sharashenidze",
+    "email": "nino.sharashenidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ნინო შარაშენიძე",
+    "courses": [
+      "ქართული ენა აკადემიური მიზნებისთვის",
+      "ახალი ქართული ენა - მორფოლოგია 2"
+    ]
+  },
+  {
+    "tsuId": 662,
+    "firstName": "Nino",
+    "lastName": "Chikovani",
+    "email": "nino.chikovani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ნინო ჩიქოვანი",
+    "courses": [
+      "შესავალი კულტურის მეცნიერებებში",
+      "კულტურული ტრავმა",
+      "ისტორიის აღქმა და რეპრეზენტაცია, მეხსიერების პოლიტიკა",
+      "საქართველოს საბჭოთა წარსული კოლექტიურ მეხსიერებაში",
+      "ინტერკულტურული კვლევები"
+    ]
+  },
+  {
+    "tsuId": 787,
+    "firstName": "Nino",
+    "lastName": "Tsereteli",
+    "email": "nino.tsereteli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნინო წერეთელი",
+    "courses": [
+      "შედარებითი ლიტერატურათმცოდნეობის საფუძვლები",
+      "ლიტერატურა კულტურათა კომუნიკაციისა და ინტერმედიალობის კონტექსტში",
+      "საბჭოთა ცენზურა და თარგმანი",
+      "მხატვრული თარგმანის კრიტიკა",
+      "ზეპირი თარგმანის სტრატეგიები 2 (გერმანული)"
+    ]
+  },
+  {
+    "tsuId": 823,
+    "firstName": "Nino",
+    "lastName": "Chrikishvili",
+    "email": "nino.chrikishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნინო ჭრიკიშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 9136,
+    "firstName": "Nodar",
+    "lastName": "Ardoteli",
+    "email": "nodar.ardoteli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ნოდარ არდოტელი",
+    "courses": [
+      "ჩეჩნური ენა",
+      "ჰურიტულ-ურარტული და იბერიულ კავკასიური ენები",
+      "ინგუშური ენა"
+    ]
+  },
+  {
+    "tsuId": 722,
+    "firstName": "Nunu",
+    "lastName": "Kapanadze",
+    "email": "nunu.kapanadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ნუნუ კაპანაძე",
+    "courses": [
+      "გერმანული ენის ისტორია",
+      "გერმანული ენა",
+      "ტერმინოლოგია და დარგობრივი ტექსტის ლინგვისტიკა (გერმანული ენის მასალაზე)"
+    ]
+  },
+  {
+    "tsuId": 9134,
+    "firstName": "Omiko",
+    "lastName": "Ejibia",
+    "email": "omikoejibia@gmail.com",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ომიკო ეჯიბია",
+    "courses": [
+      "ებრაელი ერის ისტორია",
+      "არაბული ქვეყნების ისტორია (ახალი და უახლესი პერიოდი)",
+      "ახლო აღმოსავლეთის ისტორია (ახალი და უახლესი პერიოდი)",
+      "პოლიტიკური, სოციალ- ეკონომიკური და კულტურული პროცესები ახლო აღმოსავლეთის ქვეყნებში (ახალი და უახლესი პერიოდი)",
+      "აღმოსავლეთი და დასავლეთი ახალ და უახლეს პერიოდში",
+      "კონფლიქტი და დიპლომატია თანამედროვე ახლო აღმოსავლეთში"
+    ]
+  },
+  {
+    "tsuId": 660,
+    "firstName": "Ramaz",
+    "lastName": "Kurdadze",
+    "email": "ramaz.kurdadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "რამაზ ქურდაძე",
+    "courses": []
+  },
+  {
+    "tsuId": 680,
+    "firstName": "Revaz",
+    "lastName": "Abashia",
+    "email": "revaz.abashia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "რევაზ აბაშია",
+    "courses": [
+      "იბერიულ კავკასიურ ენათა შესწავლის ისტორია (სავალდებულო მესამე სემესტრისთვის)",
+      "ხუნძური ენა",
+      "ქართველურ ენათა შედარებითი გრამატიკა"
+    ]
+  },
+  {
+    "tsuId": 704,
+    "firstName": "Rozeta",
+    "lastName": "Gujejiani",
+    "email": "rozeta.gujejiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "როზეტა გუჯეჯიანი",
+    "courses": [
+      "საქართველოს ეთნოლოგია",
+      "საქართველოს ისტორიული ეთნოლოგია",
+      "ქართული ეთნოგრაფიული მემკვიდრეობა",
+      "რიტუალური პრაქტიკა თანამედროვე მსოფლოში"
+    ]
+  },
+  {
+    "tsuId": 686,
+    "firstName": "Rusudan",
+    "lastName": "Asatiani",
+    "email": "rusudani.asatiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "რუსუდან ასათიანი",
+    "courses": [
+      "ენათმეცნიერების შესავალი",
+      "მორფოსინტაქსის თეორია",
+      "ინფორმაციის სტრუქტურირება და ტექსტის აგება"
+    ]
+  },
+  {
+    "tsuId": 708,
+    "firstName": "Rusudan",
+    "lastName": "Dolidze",
+    "email": "rusudan.dolidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "რუსუდან დოლიძე",
+    "courses": [
+      "ენა და ლინგვისტიკა (ინგლისურ ენაზე)",
+      "სოციოლინგვისტიკა (ინგლისურ ენაზე)"
+    ]
+  },
+  {
+    "tsuId": 713,
+    "firstName": "Rusudan",
+    "lastName": "Zekalashvili",
+    "email": "rusudan.zekalashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "რუსუდან ზექალაშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 753,
+    "firstName": "Rusudan",
+    "lastName": "Nishnianidze",
+    "email": "rusudani.nishnianidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "რუსუდან ნიშნიანიძე",
+    "courses": [
+      "უახლესი ქართული ლიტერატურის ისტორია",
+      "თანამედროვე ქართული დრამატურგია",
+      "გალაკტიონ ტაბიძის ლიტერატურული მემკვიდრეობა"
+    ]
+  },
+  {
+    "tsuId": 783,
+    "firstName": "Rusudan",
+    "lastName": "Tsanava",
+    "email": "rusudan.tsanava@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "რუსუდან ცანავა",
+    "courses": []
+  },
+  {
+    "tsuId": 812,
+    "firstName": "Salome",
+    "lastName": "Kenchoshvili",
+    "email": "salome.kenchoshvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "სალომე კენჭოშვილი",
+    "courses": [
+      "შუა საუკუნების რენესანსი XIII-XVI საუკუნეები",
+      "ბაროკოდან დეკადენტობამდე: XVII-XIX საუკუნეები",
+      "მასობრივი კრიზისის (პანდემია, ომი და სხვ.) თემა იტალიურ ლიტერატურაში",
+      "იტალიური ლიტერატურა და კინოხელოვნება ევროპული ეგზისტენციალიზმის კონტექსტში",
+      "ლუიჯი პირანდელო - პროზაიკოსი და დრამატურგი"
+    ]
+  },
+  {
+    "tsuId": 755,
+    "firstName": "Salome",
+    "lastName": "Omiadze",
+    "email": "salome.omiadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "სალომე ომიაძე",
+    "courses": [
+      "გამოცემის ფილოლოგია: გამოცემის ენა და სტილი",
+      "სემიოტიკა",
+      "ქართული ენის ფუნქციური სტილისტიკა",
+      "ქართული ლინგვოკულტურული სივრცე"
+    ]
+  },
+  {
+    "tsuId": 9137,
+    "firstName": "Solomon",
+    "lastName": "Tabutsadze",
+    "email": "solomontabutsadze@gmail.com",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "სოლომონ ტაბუცაძე",
+    "courses": [
+      "დრამის პოეტიკა",
+      "თანამედროვე ლიტერატურული მიმდინარეობანი - მოდერნიზმიდან გლობალიზაციამდე",
+      "შედარებითი ლიტერატურათმცოდნეობა (კომპარატივისტიკა)"
+    ]
+  },
+  {
+    "tsuId": 8851,
+    "firstName": "Sopio",
+    "lastName": "Totibadze",
+    "email": "sofiototibadze@yahoo.com",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "",
+    "originalName": "სოფიო თოთიბაძე",
+    "courses": [
+      "ენა და ლინგვისტიკა (ინგლისურ ენაზე)",
+      "ინგლისური ტექსტის და დისკურსის კვლევის მეთოდები",
+      "თარგმანმცოდნეობის კვლევის მეთოდები"
+    ]
+  },
+  {
+    "tsuId": 746,
+    "firstName": "Sopio",
+    "lastName": "Mujiri",
+    "email": "sopio.mujiri@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "სოფიო მუჯირი",
+    "courses": [
+      "გერმანული ენა 2",
+      "ზეპირი თარგმანის სტრატეგიები 2 (გერმანული)",
+      "გერმანული ენის ფონეტიკა/ფონოლოგია"
+    ]
+  },
+  {
+    "tsuId": 677,
+    "firstName": "Sopio",
+    "lastName": "Shamanidi",
+    "email": "sopio.shamanidi@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "სოფიო შამანიდი",
+    "courses": [
+      "თანამედროვე ბერძნული პოეზიის კორიფეები",
+      "თანამედროვე ბერძენი ავტორი"
+    ]
+  },
+  {
+    "tsuId": 775,
+    "firstName": "Patima",
+    "lastName": "Sheqlashvili",
+    "email": "pati.sheklashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ფატიმა შეყლაშვილი",
+    "courses": [
+      "ევროპისა და ამერიკის ქვეყნების უახლესი ისტორია (1914–1945)",
+      "გერმანია 1871-1945 წლებში",
+      "სამხრეთ-აღმოსავლეთ ევროპის ქვეყნები XIX საუკუნის ბოლოს და XX საუკუნის პირველ ნახევარში და ევროპული პოლიტიკა"
+    ]
+  },
+  {
+    "tsuId": 685,
+    "firstName": "Patman",
+    "lastName": "Antadze-malashkhia",
+    "email": "patman.antadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ფატმან ანთაძე-მალაშხია",
+    "courses": []
+  },
+  {
+    "tsuId": 8866,
+    "firstName": "Ketevan",
+    "lastName": "Antelava",
+    "email": "ketevan.antelava@tsu.ge",
+    "emailGuessed": true,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "",
+    "originalName": "ქეთევან ანთელავა",
+    "courses": []
+  },
+  {
+    "tsuId": 719,
+    "firstName": "Ketevan",
+    "lastName": "Kakitelashvili",
+    "email": "ketevan.kakitelashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Philosophy and Culture",
+    "originalName": "ქეთევან კაკიტელაშვილი",
+    "courses": [
+      "როგორ ვიკვლევთ კულტურას",
+      "ამერიკის შეერთებული შტატების კულტურა: ფორმირების და განვითარების თავისებურებანი",
+      "ინტერკულტურული კვლევები"
+    ]
+  },
+  {
+    "tsuId": 737,
+    "firstName": "Ketevan",
+    "lastName": "Lortkipanidze",
+    "email": "ketevan.lortkipanidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ქეთევან ლორთქიფანიძე",
+    "courses": [
+      "თურქული ენა 6",
+      "თურქული პრესის ენა"
+    ]
+  },
+  {
+    "tsuId": 740,
+    "firstName": "Ketevan",
+    "lastName": "Margiani-subari",
+    "email": "ketevan.margiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ქეთევან მარგიანი-სუბარი",
+    "courses": [
+      "ახალი ქართული ენა - მორფოლოგია 1",
+      "ახალი ქართული ენა - მორფოლოგია 2",
+      "ქართული ლექსიკოლოგია",
+      "ქართველური ზეპირსიტყვიერების ნიმუშების ლინგვისტური ანალიზი"
+    ]
+  },
+  {
+    "tsuId": 748,
+    "firstName": "Ketevan",
+    "lastName": "Nadareishvili",
+    "email": "ketevan.nadareishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Foreign Languages and General Philology",
+    "originalName": "ქეთევან ნადარეიშვილი",
+    "courses": [
+      "შესავალი კლასიკურ ფილოლოგიაში",
+      "ძველი ბერძენი ავტორი",
+      "ანტიკური ლიტერატურის ჟანრები 2 - ლირიკა",
+      "ანტიკური ლიტერატურის ჟანრები 3 - დრამა",
+      "ქალი ანტიკურ სამყაროში"
+    ]
+  },
+  {
+    "tsuId": 749,
+    "firstName": "Ketevan",
+    "lastName": "Nadiradze",
+    "email": "ketevan.nadiradze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ქეთევან ნადირაძე",
+    "courses": [
+      "საქართველოს ისტორია",
+      "საქართველოს ისტორია (1801–1917)",
+      "ქალაქი და საქალაქო ცხოვრება შუა საუკუნეების საქართველოში",
+      "მთიელთა ჩამოსახლების პრობლემა საქართველოში (აფხაზეთის და ცხინვალის რეგიონი)",
+      "ქართული საისტორიო მწერლობა"
+    ]
+  },
+  {
+    "tsuId": 761,
+    "firstName": "Ketevan",
+    "lastName": "Sikharulidze",
+    "email": "ketevan.sikharulidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ქეთევან სიხარულიძე",
+    "courses": [
+      "ორი ა ქართული ფოლკლორი",
+      "ხალხური და ლიტერატურული ბალადა",
+      "შედარებითი მითოლოგია",
+      "ხალხური ეპოსის ტიპოლოგია",
+      "ქართულ-კავკასიური ფოლკლორული ურთიერთობანი"
+    ]
+  },
+  {
+    "tsuId": 820,
+    "firstName": "Ketevan",
+    "lastName": "Kutateladze",
+    "email": "ketevan.kutateladze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ქეთევან ქუთათელაძე",
+    "courses": [
+      "საქართველო და ქართველები სომხური თხრობითი წყაროების მიხედვით (V-XVIII სს.)"
+    ]
+  },
+  {
+    "tsuId": 646,
+    "firstName": "Ketevan",
+    "lastName": "Khutsishvili",
+    "email": "ketevan.khutsishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ქეთევან ხუციშვილი",
+    "courses": [
+      "შესავალი ეთნოლოგიაში",
+      "ძირითადი ანთროპოლოგიური სკოლები",
+      "ეთნოგრაფიული პრაქტიკა",
+      "კვლევის თვისებრივი მეთოდები",
+      "ანთროპოლოგიური კვლევის პრაქტიკა"
+    ]
+  },
+  {
+    "tsuId": 638,
+    "firstName": "Tsira",
+    "lastName": "Baramidze",
+    "email": "tsira.baramidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ცირა ბარამიძე",
+    "courses": []
+  },
+  {
+    "tsuId": 716,
+    "firstName": "Khatuna",
+    "lastName": "Tumanishvili",
+    "email": "khatuna.tumanishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ხათუნა თუმანიშვილი",
+    "courses": [
+      "არაბული ენა 2"
+    ]
+  },
+  {
+    "tsuId": 739,
+    "firstName": "Khvtiso",
+    "lastName": "Mamisimedishvili",
+    "email": "khvtiso.mamisimedishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Georgian Philology",
+    "originalName": "ხვთისო მამისიმედიშვილი",
+    "courses": [
+      "ქართული ფოლკლორი",
+      "ჩეჩნურ ინგუშური ფოლკლორი და ლიტერატურა",
+      "ქართული ფოლკლორისტიკის ისტორია",
+      "ფოლკლორი და ისტორიული სინამდვილე"
+    ]
+  },
+  {
+    "tsuId": 676,
+    "firstName": "Jaba",
+    "lastName": "Samushia",
+    "email": "jaba.samushia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "History",
+    "originalName": "ჯაბა სამუშია",
+    "courses": [
+      "საქართველოს სამხედრო ისტორია (უძველესი დროიდან XVIII საუკუნემდე)",
+      "ქართული დიპლომატიის ისტორია",
+      "ყოველდღიურობის ისტორია შუა საუკუნეების საქართველოში"
+    ]
+  },
+  {
+    "tsuId": 727,
+    "firstName": "Joni",
+    "lastName": "Kvitsiani",
+    "email": "joni.kvitsiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Humanities",
+    "department": "Regional Studies",
+    "originalName": "ჯონი კვიციანი",
+    "courses": [
+      "შესავალი კავკასიოლოგიაში",
+      "კავკასიის ხალხთა ისტორია",
+      "კაზაკები კავკასიაში: ისტორია და კულტურა",
+      "კავკასიის ხალხთა ისტორია და კულტურა ( თეორიული ძიებანი)"
+    ]
+  }
+]

@@ -11,7 +11,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const rows = parse(await readFile(FILE, "utf-8"), { columns: true });
 let found = 0;
 let missing = 0;
-
+ 
 for (const row of rows) {
     if (row.email) continue;
 

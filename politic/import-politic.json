@@ -1,0 +1,1054 @@
+[
+  {
+    "tsuId": 567,
+    "firstName": "Zviadi",
+    "lastName": "Abashidze",
+    "email": "zviad.abashidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "ზვიადი აბაშიძე",
+    "courses": [
+      "პოლიტიკის მეცნიერების შესავალი",
+      "შედარებითი პოლიტიკა",
+      "პოლიტიკური თეორიის ძირითადი პრობლემები",
+      "მმართველობა და საჯარო პოლიტიკა სამხრეთ კავკასიაში, ახალ აღმოსავლეთ ევროპასა და ბალტიის სახელმწიფოებში: შედარებითი ანალიზი"
+    ]
+  },
+  {
+    "tsuId": 537,
+    "firstName": "Zurabi",
+    "lastName": "Abashidze",
+    "email": "zurab.abashidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "ზურაბი აბაშიძე",
+    "courses": [
+      "კონფლიქტები „ცივი ომისა“ და მის შემდგომ პერიოდში (1945-1999)"
+    ]
+  },
+  {
+    "tsuId": 9190,
+    "firstName": "Gvantsa",
+    "lastName": "Abdaladze",
+    "email": "gvantsa.abdaladze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "International Relations",
+    "originalName": "გვანცა აბდალაძე",
+    "courses": [
+      "საერთაშორისო ურთიერთობების შესავალი",
+      "საერთაშორისო ურთიერთობების თეორიები",
+      "რუსეთის საგარეო პოლიტიკა",
+      "რბილი ძალა საერთაშორისო ურთიერთობებში",
+      "საერთაშორისო ურთიერთობების თეორია"
+    ]
+  },
+  {
+    "tsuId": 570,
+    "firstName": "Pikria",
+    "lastName": "Asanishvili",
+    "email": "pikria.asanishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "International Relations",
+    "originalName": "ფიქრია ასანიშვილი",
+    "courses": [
+      "საერთაშორისო ურთიერთობების შესავალი",
+      "ისლამის სამყაროს პოლიტიკა",
+      "სამხრეთ კავკასიის ქვეყნების პოლიტიკა საბჭოთა კავშირის დაშლის შემდეგ",
+      "დიდი სახელმწიფოების საგარეო პოლიტიკა",
+      "ამერიკის შეერთებული შტატების საგარეო პოლიტიკა და დიპლომატია"
+    ]
+  },
+  {
+    "tsuId": 2330,
+    "firstName": "Medea",
+    "lastName": "Badashvili",
+    "email": "medea.badashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "მედეა ბადაშვილი",
+    "courses": [
+      "ქართული ენა აკადემიური მიზნებისათვის",
+      "პროექტის მენეჯმენტი / Project management"
+    ]
+  },
+  {
+    "tsuId": 578,
+    "firstName": "Tamar",
+    "lastName": "Belkania",
+    "email": "tamar.belkania@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "თამარ ბელქანია",
+    "courses": [
+      "საარქივო დოკუმენტებზე მუშაობა",
+      "ტელემედია"
+    ]
+  },
+  {
+    "tsuId": 596,
+    "firstName": "Nodari",
+    "lastName": "Belkania",
+    "email": "nodar.belkania@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "ნოდარი ბელქანია",
+    "courses": [
+      "ინტერპერსონალური კომუნიკაციის ფსიქოლოგია",
+      "ბიოგრაფიკა",
+      "აღმოსავლეთის და დასავლეთის ცივილიზაციები",
+      "კონსულტირების ფილოსოფიური და ეთიკური საფუძვლები",
+      "ინტერპერსონალური კომუნიკაციის პრაქტიკა"
+    ]
+  },
+  {
+    "tsuId": 607,
+    "firstName": "Amirani",
+    "lastName": "Berdzenishvili",
+    "email": "amiram.berdzenishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ამირანი ბერძენიშვილი",
+    "courses": [
+      "კლასიკური სოციალური თეორიები",
+      "საზოგადოებრივი გეოგრაფია და სოციალური თეორიები",
+      "ინფორმაციული საზოგადოების თეორიები"
+    ]
+  },
+  {
+    "tsuId": 542,
+    "firstName": "Lela",
+    "lastName": "Gaprindashvili",
+    "email": "lela.gafrindashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ლელა გაფრინდაშვილი",
+    "courses": [
+      "სოციალური კვლევები: თეორია, მეთოდოლოგია, პრაქტიკა"
+    ]
+  },
+  {
+    "tsuId": 600,
+    "firstName": "Revazi",
+    "lastName": "Gachechiladze",
+    "email": "revaz.gachechiladze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "რევაზი გაჩეჩილაძე",
+    "courses": [
+      "ახლო აღმოსავლეთის საზოგადოებრივი გეოგრაფია",
+      "ახლო აღმოსავლეთის პოლიტიკური გეოგრაფია"
+    ]
+  },
+  {
+    "tsuId": 593,
+    "firstName": "Mariami",
+    "lastName": "Gersamia",
+    "email": "mariam.gersamia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "მარიამი გერსამია",
+    "courses": [
+      "საზოგადოებასთან ურთიერთობის თეორიები",
+      "საინფორმაციო ომი და უსაფრთხოება / Information warfare and security",
+      "მედიაფსიქოლოგიის თეორიები და ისტორია / Theories and history of media psychology",
+      "სტაჟირების კრედიტ-კურსი / Internship credit- course 1",
+      "სოციალური მედიის გამოყენების ეფექტები"
+    ]
+  },
+  {
+    "tsuId": 599,
+    "firstName": "Giorgi",
+    "lastName": "Gogsadze",
+    "email": "giorgi.gogsadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "გიორგი გოგსაძე",
+    "courses": [
+      "მოსახლეობის გეოგრაფია",
+      "გეოპოლიტიკა და ეთნოპოლიტიკური კონფლიქტების გეოგრაფია"
+    ]
+  },
+  {
+    "tsuId": 605,
+    "firstName": "Zurabi",
+    "lastName": "Davitashvili",
+    "email": "zurab.davitashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "International Relations",
+    "originalName": "ზურაბი დავითაშვილი",
+    "courses": [
+      "საერთაშორისო ურთიერთობების შესავალი",
+      "ისტორიული და პოლიტიკური გეოგრაფია",
+      "გლობალიზაცია და გლობალური პრობლემები"
+    ]
+  },
+  {
+    "tsuId": 8416,
+    "firstName": "Ana",
+    "lastName": "Diakonidze",
+    "email": "ana.diakonidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ანა დიაკონიძე",
+    "courses": [
+      "რაოდენობრივი სოციოლოგიური კვლევის პრაქტიკუმი 1",
+      "სახელმწიფო და ეკონომიკა – სოციოლოგიური პერსპექტივა"
+    ]
+  },
+  {
+    "tsuId": 561,
+    "firstName": "Tamar",
+    "lastName": "Dolbaia",
+    "email": "tamar.dolbaia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "თამარ დოლბაია",
+    "courses": [
+      "საზოგადოებრივი გეოგრაფიის შესავალი",
+      "ზოგადი ფიზიკური გეოგრაფია"
+    ]
+  },
+  {
+    "tsuId": 584,
+    "firstName": "Valeriani",
+    "lastName": "Dolidze",
+    "email": "valerian.dolidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "ვალერიანი დოლიძე",
+    "courses": [
+      "არჩევნები და საზოგადოება",
+      "ეკონომიკა და საჯარო პოლიტიკა"
+    ]
+  },
+  {
+    "tsuId": 540,
+    "firstName": "Natela",
+    "lastName": "Donadze",
+    "email": "natela.donadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ნათელა დონაძე",
+    "courses": [
+      "თვისებრივი სოციოლოგიური კვლევის მეთოდები 1",
+      "თვისებრივი სოციოლოგიური კვლევის პრაქტიკუმი 1",
+      "სამაგისტრო კვლევის დიზაინი"
+    ]
+  },
+  {
+    "tsuId": 564,
+    "firstName": "Salome",
+    "lastName": "Dundua",
+    "email": "salome.dundua@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "სალომე დუნდუა",
+    "courses": [
+      "პოლიტიკის მეცნიერების შესავალი",
+      "პოლიტიკური იდეოლოგიები",
+      "პოლიტიკური ანთროპოლოგია",
+      "რელიგია და იდენტობა შავი ზღვის რეგიონის ქვეყნების ევროპეიზაციის კონტექსტში",
+      "პოლიტიკური იდეოლოგიები და საჯარო პოლიტიკური პროცესი"
+    ]
+  },
+  {
+    "tsuId": 547,
+    "firstName": "Nino",
+    "lastName": "Durglishvili",
+    "email": "nino.durglishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ნინო დურგლიშვილი",
+    "courses": [
+      "მონაცემთა ანალიზი",
+      "რაოდენობრივი სოციოლოგიური კვლევის მეთოდები 1",
+      "რაოდენობრივი სოციოლოგიური კვლევის პრაქტიკუმი 1"
+    ]
+  },
+  {
+    "tsuId": 9141,
+    "firstName": "Tamar",
+    "lastName": "Vepkhvadze",
+    "email": "tamar.vepkhvadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "თამარ ვეფხვაძე",
+    "courses": [
+      "ქართული ენა აკადემიური მიზნებისათვის"
+    ]
+  },
+  {
+    "tsuId": 604,
+    "firstName": "Tornike",
+    "lastName": "Turmanidze",
+    "email": "tornike.turmanidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "International Relations",
+    "originalName": "თორნიკე თურმანიძე",
+    "courses": [
+      "საერთაშორისო უსაფრთხოება"
+    ]
+  },
+  {
+    "tsuId": 573,
+    "firstName": "Shorena",
+    "lastName": "Turkiashvili",
+    "email": "shorena.turkiashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "შორენა თურქიაშვილი",
+    "courses": [
+      "სოციოლოგიის შესავალი",
+      "თანამედროვე სოციალური პრობლემები",
+      "სოციალურ მეცნიერებათა კვლევის მეთოდები",
+      "ოჯახის სოციოლოგია",
+      "დანაშაულის სოციოლოგია"
+    ]
+  },
+  {
+    "tsuId": 560,
+    "firstName": "Ia",
+    "lastName": "Iashvili",
+    "email": "ia.iashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "ია იაშვილი",
+    "courses": [
+      "საქართველოს საზოგადოებრივი გეოგრაფია",
+      "მიგრაციული პროცესების გეოგრაფია",
+      "ტურიზმის მარკეტინგი"
+    ]
+  },
+  {
+    "tsuId": 603,
+    "firstName": "Korneli",
+    "lastName": "Kakachia",
+    "email": "kornel.kakachia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "კორნელი კაკაჩია",
+    "courses": []
+  },
+  {
+    "tsuId": 606,
+    "firstName": "Iago",
+    "lastName": "Kachkachishvili",
+    "email": "iago.kachkachishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "იაგო კაჭკაჭიშვილი",
+    "courses": [
+      "სოციოლოგიის შესავალი",
+      "თანამედროვე სოციალური თეორიები 1",
+      "თვისებრივი სოციოლოგიური კვლევის პრაქტიკუმი 1",
+      "პოსტმოდერნული სოციალური თეორიები",
+      "პრაქტიკუმი სოციოლოგიაში 3"
+    ]
+  },
+  {
+    "tsuId": 558,
+    "firstName": "Giorgi",
+    "lastName": "Kvinikadze",
+    "email": "giorgi.kvinikadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "გიორგი კვინიკაძე",
+    "courses": [
+      "საზოგადოებრივი გეოგრაფიის შესავალი",
+      "საქართველოს საზოგადოებრივი გეოგრაფია",
+      "მსოფლიოს მოსახლეობის გეოგრაფია"
+    ]
+  },
+  {
+    "tsuId": 555,
+    "firstName": "Natia",
+    "lastName": "Kuprashvili",
+    "email": "natia.kuprashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "ნათია კუპრაშვილი",
+    "courses": [
+      "ონლაინ მედია",
+      "მონაცემთა ანალიზი და მედიარეპროდუცირება",
+      "ციფრული მედია",
+      "კიბერკულტურა და ჟურნალიზმი"
+    ]
+  },
+  {
+    "tsuId": 602,
+    "firstName": "Aleksandre",
+    "lastName": "Kukhianidze",
+    "email": "alexandre.kukhianidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "ალექსანდრე კუხიანიძე",
+    "courses": [
+      "პოლიტიკური კორუფცია და ორგანიზებული დანაშაული",
+      "საგანგებო სიტუაციების მართვა"
+    ]
+  },
+  {
+    "tsuId": 597,
+    "firstName": "Vazha",
+    "lastName": "Lortkipanidze",
+    "email": "vazha.lordkipanidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "ვაჟა ლორთქიფანიძე",
+    "courses": [
+      "დემოგრაფიის საფუძვლები",
+      "მსოფლიოს მოსახლეობის დემოგრაფიული განვითარების ტენდენციები და მიგრაციები"
+    ]
+  },
+  {
+    "tsuId": 9036,
+    "firstName": "Lasha",
+    "lastName": "Matiashvili",
+    "email": "lasha.matiashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ლაშა მათიაშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 550,
+    "firstName": "Khatuna",
+    "lastName": "Maisashvili",
+    "email": "khatuna.maisashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "ხათუნა მაისაშვილი",
+    "courses": []
+  },
+  {
+    "tsuId": 2334,
+    "firstName": "Teona",
+    "lastName": "Mataradze",
+    "email": "teona.matradze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "თეონა მატარაძე",
+    "courses": [
+      "სოციალურ მეცნიერებათა კვლევის მეთოდები",
+      "სოციალური კვლევის მეთოდები",
+      "პოსტსოციალიზმის ანთროპოლოგიური შესწავლა"
+    ]
+  },
+  {
+    "tsuId": 595,
+    "firstName": "Guguli",
+    "lastName": "Maghradze",
+    "email": "guguli.magradze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "გუგული მაღრაძე",
+    "courses": [
+      "კონფლიქტი, გენდერი და მშვიდობის მშენებლობა",
+      "კონფლიქტოლოგია",
+      "საინფორმაციო უსაფრთხოების სტრატეგია და ფსიქოლოგიური ომი",
+      "მშვიდობის მშენებლობა"
+    ]
+  },
+  {
+    "tsuId": 576,
+    "firstName": "Daviti",
+    "lastName": "Matsaberidze",
+    "email": "davit.matsaberidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "International Relations",
+    "originalName": "დავითი მაცაბერიძე",
+    "courses": [
+      "იდენტობა და პოლიტიკა",
+      "ნაციონალიზმის თეორია და ისტორია",
+      "კვლევის დიზაინი საერთაშორისო ურთიერთობებში",
+      "სამხრეთ კავკასიის გეოპოლიტიკა",
+      "კავკასიის კონფლიქტები",
+      "აკადემიური წერა და კვლევის დიზაინი პოლიტიკის მეცნიერებაში",
+      "საერთაშორისო ურთიერთობების ძირითადი ტექსტები",
+      "პოლიტიკის, კულტურისა და რელიგიის ურთიერთქმედება კავკასიაში (პოსტსაბჭოთა პერიოდი)",
+      "ეთნოსთაშორისი ურთიერთობებისა და კონფლიქტების დინამიკა კავკასიაში (პოსტსაბჭოთა პერიოდი)"
+    ]
+  },
+  {
+    "tsuId": 601,
+    "firstName": "Malkhazi",
+    "lastName": "Matsaberidze",
+    "email": "malkhaz.matsaberidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "მალხაზი მაცაბერიძე",
+    "courses": [
+      "საქართველოს პოლიტიკური სისტემა",
+      "პოლიტიკური მეცნიერების ისტორია",
+      "ივანე ჯავახიშვილი პოლიტიკური კონცეფცია",
+      "საბჭოთა კავშირი: პოლიტიკა და იდეოლოგია",
+      "ქართული პოლიტიკური აზროვნების ევროპეიზაცია",
+      "თანამედროვე პოლიტიკური მეცნიერება",
+      "პოლიტიკური კონსულტირება",
+      "კავკასიის შედარებითი პოლიტიკა",
+      "პოსტსაბჭოთა ქვეყნების შედარებითი პოლიტიკა",
+      "თანამედროვე პოლიტიკური მეცნიერება: ძირითადი სკოლები და კონცეფციები"
+    ]
+  },
+  {
+    "tsuId": 8742,
+    "firstName": "Tinatin",
+    "lastName": "Macharashvili",
+    "email": "tinatin.macharashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "თინათინ მაჭარაშვილი",
+    "courses": [
+      "ახალი ამბების ჟურნალისტიკა",
+      "სამაუწყებლო პროდიუსირება",
+      "ანალიზის და მოსაზრების წერა"
+    ]
+  },
+  {
+    "tsuId": 546,
+    "firstName": "Tamari",
+    "lastName": "Makharadze",
+    "email": "tamar.makharadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "თამარი მახარაძე",
+    "courses": [
+      "სოციალური ფსიქოლოგია",
+      "სოციალური მუშაობის კვლევის მეთოდები 1",
+      "ადამიანის ქცევა სოციალურ გარემოში 1",
+      "სოციალური მუშაობის ზოგადი პრაქტიკის თეორიული საფუძვლები თემებსა და ორგანიზაციებთან მუშაობა",
+      "ადამიანის ქცევა სოციალურ გარემოში",
+      "კვლევითი პროექტი"
+    ]
+  },
+  {
+    "tsuId": 8415,
+    "firstName": "Giorgi",
+    "lastName": "Melikidze",
+    "email": "giorgi.melikidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "გიორგი მელიქიძე",
+    "courses": [
+      "პოლიტიკური კომუნიკაცია",
+      "ეკონომიკური პოლიტიკის საფუძვლები",
+      "აკადემიური წერა და სამაგისტრო კვლევის დიზაინი",
+      "საჯარო პოლიტიკის თეორია"
+    ]
+  },
+  {
+    "tsuId": 563,
+    "firstName": "Valeriani",
+    "lastName": "Melikidze",
+    "email": "valerian.melikidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "ვალერიანი მელიქიძე",
+    "courses": [
+      "მსოფლიოს რეგიონებისა და ქვეყნების საზოგადოებრივი გეოგრაფია (ევროპა, დიდი ახლო აღმოსავლეთი, ჩრდილოეთ ამერიკა)"
+    ]
+  },
+  {
+    "tsuId": 579,
+    "firstName": "Tea",
+    "lastName": "Mzhavanadze",
+    "email": "tatia.mzhavanadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "თეა მჟავანაძე",
+    "courses": [
+      "რადიომედია"
+    ]
+  },
+  {
+    "tsuId": 591,
+    "firstName": "Marina",
+    "lastName": "Muskhelishvili",
+    "email": "marina.muskhelishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "მარინა მუსხელიშვილი",
+    "courses": [
+      "სამოქალაქო საზოგადოება შედარებით პერსპექტივაში",
+      "დემოკრატია, სამოქალაქო საზოგადოება და სოციალური სტრუქტურა შედარებით პერსპექტივაში",
+      "დემოკრატია, პოსტდემოკრატია, პოპულიზმი",
+      "მედიასისტემები ტრანსფორმაციის პროცესში"
+    ]
+  },
+  {
+    "tsuId": 538,
+    "firstName": "Salome",
+    "lastName": "Namicheishvili",
+    "email": "salome.namicheishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "სალომე ნამიჭეიშვილი",
+    "courses": [
+      "სოციალური მუშაობის შესავალი",
+      "სოციალური მუშაობის პრაქტიკის შესავალი (პრაქტიკა 1)",
+      "სოციალური მუშაობა და ბავშვთა დაცვა ძალადობისა და უგულებელყოფისაგან",
+      "სოციალური მუშაობა ადგილობრივ და საერთაშორისო კონტექსტში",
+      "სოციალური მუშაობა და ბავშვთა კეთილდღეობა",
+      "სოციალური მუშაობა სისხლის სამართლის მართლმსაჯულების სისტემაში"
+    ]
+  },
+  {
+    "tsuId": 8564,
+    "firstName": "Vladimeri",
+    "lastName": "Napetvaridze",
+    "email": "lado.nafetvaridze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "ვლადიმერი ნაფეტვარიძე",
+    "courses": [
+      "პოლიტიკის მეცნიერების შესავალი",
+      "პოლიტიკა და თანამედროვე ტექნოლოგიები"
+    ]
+  },
+  {
+    "tsuId": 562,
+    "firstName": "Nino",
+    "lastName": "Pavliashvili",
+    "email": "nino.pavliashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "ნინო პავლიაშვილი",
+    "courses": [
+      "საქართველოს ტურიზმის გეოგრაფია",
+      "მსოფლიო ტურიზმის გეოგრაფია",
+      "ევროპის ტურიზმის გეოგრაფია"
+    ]
+  },
+  {
+    "tsuId": 590,
+    "firstName": "Gia",
+    "lastName": "Zhorzholiani",
+    "email": "gia.zhorzholiani@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "გია ჟორჟოლიანი",
+    "courses": [
+      "დემოკრატიზაცია და ტრანზაცია",
+      "შედარებითი პოლიტიკა: ინსტიტუციური ანალიზი",
+      "ეკონომიკური განვითარება შედარებით პერსპექტივაში",
+      "პოსტკომუნისტური მმართველი კლასი"
+    ]
+  },
+  {
+    "tsuId": 598,
+    "firstName": "Iosebi",
+    "lastName": "Salukvadze",
+    "email": "joseph.salukvadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "იოსები სალუქვაძე",
+    "courses": [
+      "საზოგადოებრივი გეოგრაფიის შესავალი",
+      "მსოფლიოს ქალაქები: გეოურბანისტიკის საფუძვლები"
+    ]
+  },
+  {
+    "tsuId": 577,
+    "firstName": "Nikolozi",
+    "lastName": "Samkharadze",
+    "email": "nikoloz.samkharadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "International Relations",
+    "originalName": "ნიკოლოზი სამხარაძე",
+    "courses": [
+      "საერთაშორისო კონფლიქტები: ქეისები"
+    ]
+  },
+  {
+    "tsuId": 559,
+    "firstName": "Anzori",
+    "lastName": "Sakhvadze",
+    "email": "anzor.sakhvadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "ანზორი სახვაძე",
+    "courses": [
+      "დემოგრაფია 1",
+      "მსოფლიო მოსახლეობის დემოგრაფიული კონცეფციები"
+    ]
+  },
+  {
+    "tsuId": 8414,
+    "firstName": "Natia",
+    "lastName": "Svanidze",
+    "email": "natia.svanidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "ნათია სვანიძე",
+    "courses": [
+      "რადიომედია",
+      "პოლიტიკის საკითხების გაშუქება"
+    ]
+  },
+  {
+    "tsuId": 9035,
+    "firstName": "Sandro",
+    "lastName": "Tabatadze",
+    "email": "sandro.tabatadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "სანდრო ტაბატაძე",
+    "courses": [
+      "საჯარო პოლიტიკა",
+      "პოლიტიკურ მოძღვრებათა ისტორია (ანტიკურობიდან ახალ დრომდე)",
+      "ულტრამემარჯვენეობა და ევროსკეპტიციზმის პოლიტიკა",
+      "შედარებითი საჯარო პოლიტიკა"
+    ]
+  },
+  {
+    "tsuId": 554,
+    "firstName": "Nanuli",
+    "lastName": "Talakhadze",
+    "email": "nanuli.talakhadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "ნანული ტალახაძე",
+    "courses": [
+      "რადიომედია"
+    ]
+  },
+  {
+    "tsuId": 553,
+    "firstName": "Maia",
+    "lastName": "Toradze",
+    "email": "maia.toradze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "მაია ტორაძე",
+    "courses": [
+      "ბეჭდური მედია",
+      "მედიისა და კომუნიკაციის კვლევის მეთოდები"
+    ]
+  },
+  {
+    "tsuId": 566,
+    "firstName": "Avtandili",
+    "lastName": "Tukvadze",
+    "email": "avtandil.tukvadz@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "ავთანდილი ტუკვაძე",
+    "courses": [
+      "პოლიტიკური კულტურა",
+      "გლობალიზაცია და საერთაშორისო ორგანიზაციები",
+      "პოლიტიკური ელიტისა და ლიდერობის თეორიები"
+    ]
+  },
+  {
+    "tsuId": 8440,
+    "firstName": "Lasha",
+    "lastName": "Tughushi",
+    "email": "lasha.tugushi@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "ლაშა ტუღუში",
+    "courses": [
+      "კონფლიქტი, გენდერი და მშვიდობის მშენებლობა",
+      "საერთაშორისო კონფლიქტები"
+    ]
+  },
+  {
+    "tsuId": 571,
+    "firstName": "Jaba",
+    "lastName": "Urotadze",
+    "email": "jaba.urotadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "ჯაბა უროტაძე",
+    "courses": [
+      "სოციალური დაცვის პოლიტიკა და ისტორია"
+    ]
+  },
+  {
+    "tsuId": 8441,
+    "firstName": "Natela",
+    "lastName": "Partskhaladze",
+    "email": "natia.partskhaladze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ნათელა ფარცხალაძე",
+    "courses": [
+      "სოციალური მუშაობის შესავალი",
+      "სოციალური მუშაობის ზოგადი პრაქტიკის თეორიული საფუძვლები: ინდივიდებსა და ოჯახებთან მუშაობა",
+      "სოციალური მუშაობის პრაქტიკის შესავალი (პრაქტიკა 2)",
+      "სოციალური მუშაობა ადგილობრივ და საერთაშორისო კონტექსტში"
+    ]
+  },
+  {
+    "tsuId": 582,
+    "firstName": "Tamari",
+    "lastName": "Karaia",
+    "email": "tamar.karaia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Political Science",
+    "originalName": "თამარი ქარაია",
+    "courses": [
+      "პოლიტიკის კვლევის მეთოდები",
+      "მეხსიერების პოლიტიკა,თეორია და პრაქტიკა",
+      "სამაგისტრო თეზისის სემინარი MA Thesis Seminar",
+      "მეთოდები პოლიტოლოგიაში I"
+    ]
+  },
+  {
+    "tsuId": 544,
+    "firstName": "Kakha",
+    "lastName": "Ketsbaia",
+    "email": "kaxa.ketsbaia@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "კახა ქეცბაია",
+    "courses": [
+      "რელიგიის სოციოლოგია"
+    ]
+  },
+  {
+    "tsuId": 556,
+    "firstName": "Manana",
+    "lastName": "Shamilishvili",
+    "email": "manana.shamilishvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "მანანა შამილიშვილი",
+    "courses": [
+      "ჟურნალისტიკისა და მასობრივი კომუნიკაციის შესავალი",
+      "მედია და პოლიტიკური კომუნიკაციები"
+    ]
+  },
+  {
+    "tsuId": 539,
+    "firstName": "Nino",
+    "lastName": "Shatberashvili",
+    "email": "nino.shatberashvili@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ნინო შატბერაშვილი",
+    "courses": [
+      "სოციალური მუშაობის შესავალი",
+      "საერთაშორისო სოციალური კეთილდღეობა",
+      "სოციალური მუშაობა საგანმანათლებლო სისტემაში",
+      "სოციალური კეთილდღეობის პოლიტიკა: სოციალური მუშაობის პერსპექტივა",
+      "სოციალური მუშაობის პრაქტიკა 3"
+    ]
+  },
+  {
+    "tsuId": 8741,
+    "firstName": "Konstantine",
+    "lastName": "Shubitidze",
+    "email": "konstantine.shubitidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "International Relations",
+    "originalName": "კონსტანტინე შუბითიძე",
+    "courses": [
+      "ევროპული და ევროატლანტიკური ინტეგრაციის ისტორია"
+    ]
+  },
+  {
+    "tsuId": 575,
+    "firstName": "Vladimeri",
+    "lastName": "Chkhaidze",
+    "email": "vladimer.chkhaidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Assistant Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Human Geography",
+    "originalName": "ვლადიმერი ჩხაიძე",
+    "courses": [
+      "შესავალი გეოინფორმაციულ სისტემებში",
+      "გეოინფორმაციული ტექნოლოგიები სოციალურ და პოლიტიკურ კვლევებში"
+    ]
+  },
+  {
+    "tsuId": 557,
+    "firstName": "Mari",
+    "lastName": "Tsereteli",
+    "email": "mari.tseretelli@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "მარი წერეთელი",
+    "courses": [
+      "ჟურნალისტიკისა და მასობრივი კომუნიკაციის შესავალი",
+      "ქართული ჟურნალისტიკის ისტორია (XIX საუკუნე)",
+      "ანალიზის და მოსაზრების წერა"
+    ]
+  },
+  {
+    "tsuId": 545,
+    "firstName": "Lia",
+    "lastName": "Tsuladze",
+    "email": "lia.tsuladze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Sociology and Social Work",
+    "originalName": "ლია წულაძე",
+    "courses": [
+      "თვისებრივი სოციოლოგიური კვლევის მეთოდები 1",
+      "თვისებრივი სოციოლოგიური კვლევის პრაქტიკუმი 1",
+      "სოციოლოგიური კვლევის თვისებრივი მეთოდები 1",
+      "სოციოლოგიური კვლევის რაოდენობრივი მეთოდები",
+      "სუბკულტურის სოციოლოგია"
+    ]
+  },
+  {
+    "tsuId": 551,
+    "firstName": "Nino",
+    "lastName": "Chalaganidze",
+    "email": "nino.chalaganidze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Associate Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Journalism and Mass Communication",
+    "originalName": "ნინო ჭალაგანიძე",
+    "courses": [
+      "ბავშვთა საკითხების გაშუქება",
+      "ტელემედია",
+      "რეპორტინგი ციფრულ მედიაში",
+      "ვიზუალური თხრობა"
+    ]
+  },
+  {
+    "tsuId": 594,
+    "firstName": "Revazi",
+    "lastName": "Jorbenadze",
+    "email": "revaz.jorbenadze@tsu.ge",
+    "emailGuessed": false,
+    "title": "Professor",
+    "faculty": "Faculty of Social and Political Sciences",
+    "department": "Interdisciplinary",
+    "originalName": "რევაზი ჯორბენაძე",
+    "courses": [
+      "ქართული ენა აკადემიური მიზნებისათვის",
+      "კონფლიქტების ანალიზი და ფასილიტაცია",
+      "მედიაცია"
+    ]
+  }
+]
